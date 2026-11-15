@@ -38,7 +38,7 @@ var __importDefault = (this && this.__importDefault) || function (mod) {
 Object.defineProperty(exports, "__esModule", { value: true });
 const path_1 = __importDefault(require("path"));
 const fs_1 = __importDefault(require("fs"));
-const ws_1 = require("ws");
+const ws_1 = __importStar(require("ws"));
 const axios_1 = __importDefault(require("axios"));
 const dotenv = __importStar(require("dotenv"));
 const provider_factory_1 = require("./providers/provider.factory");
@@ -199,6 +199,8 @@ async function fetchCandidates() {
 wss.on('connection', (ws, req) => {
     const ip = req.socket.remoteAddress;
     console.log(`Client connected from: ${ip}`);
+    let activeEnrollTimer = null;
+    let isOperationInProgress = false;
     if (ip !== '127.0.0.1' && ip !== '::1' && ip !== '::ffff:127.0.0.1') {
         console.warn(`Access Denied: connection attempt from forbidden IP ${ip}`);
         ws.close();
@@ -257,28 +259,40 @@ wss.on('connection', (ws, req) => {
                     if (!employeeId || !fingerNumber) {
                         throw new Error('employeeId and fingerNumber are required in payload');
                     }
+                    if (activeEnrollTimer) {
+                        clearTimeout(activeEnrollTimer);
+                        activeEnrollTimer = null;
+                    }
+                    isOperationInProgress = true;
                     const startRes = await provider.enrollStart(employeeId, Number(fingerNumber));
                     ws.send(JSON.stringify({
                         requestId, success: true, deviceType, action,
                         status: 'scanning', message: startRes.message
                     }));
-                    setTimeout(async () => {
+                    activeEnrollTimer = setTimeout(async () => {
+                        activeEnrollTimer = null;
                         try {
                             const completeRes = await provider.enrollComplete(employeeId, Number(fingerNumber));
-                            ws.send(JSON.stringify({
-                                requestId, success: true, deviceType, action,
-                                status: 'success',
-                                result: {
-                                    credentialReference: completeRes.credentialReference,
-                                    provider: fingerprintMode
-                                }
-                            }));
+                            isOperationInProgress = false;
+                            if (ws.readyState === ws_1.default.OPEN) {
+                                ws.send(JSON.stringify({
+                                    requestId, success: true, deviceType, action,
+                                    status: 'success',
+                                    result: {
+                                        credentialReference: completeRes.credentialReference,
+                                        provider: fingerprintMode
+                                    }
+                                }));
+                            }
                         }
                         catch (err) {
-                            ws.send(JSON.stringify({
-                                requestId, success: false, deviceType, action,
-                                error: { code: 'ENROLLMENT_FAILED', message: err.message }
-                            }));
+                            isOperationInProgress = false;
+                            if (ws.readyState === ws_1.default.OPEN) {
+                                ws.send(JSON.stringify({
+                                    requestId, success: false, deviceType, action,
+                                    error: { code: 'ENROLLMENT_FAILED', message: err.message }
+                                }));
+                            }
                         }
                     }, 1500);
                     return;
@@ -298,18 +312,36 @@ wss.on('connection', (ws, req) => {
                 if (action === 'fingerprint.identify') {
                     const candidates = await fetchCandidates();
                     console.log(`[Request ${requestId}] Matching against ${candidates.length} candidate credentials`);
+                    if (candidates.length === 0) {
+                        ws.send(JSON.stringify({
+                            requestId, success: true, deviceType, action,
+                            result: {
+                                matched: false,
+                                credentialReference: null,
+                                employeeId: null,
+                                reason: 'NO_CANDIDATES'
+                            }
+                        }));
+                        return;
+                    }
                     const res = await provider.identify(candidates);
                     ws.send(JSON.stringify({
                         requestId, success: true, deviceType, action,
                         result: {
                             matched: res.matchedEmployeeId !== null,
                             credentialReference: res.matchedCredentialReference,
-                            employeeId: res.matchedEmployeeId
+                            employeeId: res.matchedEmployeeId,
+                            reason: res.matchedEmployeeId ? null : 'NO_MATCH'
                         }
                     }));
                     return;
                 }
                 if (action === 'fingerprint.cancel') {
+                    if (activeEnrollTimer) {
+                        clearTimeout(activeEnrollTimer);
+                        activeEnrollTimer = null;
+                    }
+                    isOperationInProgress = false;
                     const res = await provider.cancel();
                     ws.send(JSON.stringify({ requestId, success: true, deviceType, action, result: res }));
                     return;
@@ -333,6 +365,11 @@ wss.on('connection', (ws, req) => {
             }));
         }
         catch (err) {
+            if (activeEnrollTimer) {
+                clearTimeout(activeEnrollTimer);
+                activeEnrollTimer = null;
+            }
+            isOperationInProgress = false;
             console.error(`[Request ${requestId}] Action failed:`, err.message);
             const errorCode = (err instanceof provider_interface_1.FingerprintError) ? err.code : 'PROVIDER_FAILURE';
             const safeMessage = (err instanceof provider_interface_1.FingerprintError) ? err.message : 'An internal hardware error occurred';
@@ -342,7 +379,23 @@ wss.on('connection', (ws, req) => {
             }));
         }
     });
-    ws.on('close', () => { console.log('Client disconnected'); });
+    ws.on('close', async () => {
+        console.log('Client disconnected');
+        if (activeEnrollTimer) {
+            clearTimeout(activeEnrollTimer);
+            activeEnrollTimer = null;
+        }
+        if (isOperationInProgress) {
+            isOperationInProgress = false;
+            try {
+                console.log('[Bridge] Auto-canceling in-flight fingerprint operation due to client disconnect');
+                await provider.cancel();
+            }
+            catch (err) {
+                console.warn('[Bridge] Error auto-canceling on client disconnect:', err?.message);
+            }
+        }
+    });
     ws.on('error', (err) => { console.error(`[Bridge] Client error: ${err.message}`); });
 });
 // ─────────────────────────────────────────────────────────────────────────────

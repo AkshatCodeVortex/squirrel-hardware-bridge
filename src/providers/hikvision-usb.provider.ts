@@ -66,6 +66,7 @@ export class HikvisionUsbFingerprintProvider
   private sdkLoaded = false;
   private deviceOpen = false;
   private operationInProgress = false;
+  private enrollTimeoutTimer: NodeJS.Timeout | null = null;
 
   private sdkVersion = 'unknown';
   private loadedDllPath = '';
@@ -418,9 +419,9 @@ export class HikvisionUsbFingerprintProvider
    * collectMode: FP_ENROLL_MODE (3) for enrollment,
    *              FP_MATCH_MODE (1) for verify/identify captures.
    */
-  private captureTemplate(
+  private async captureTemplate(
     collectMode: number
-  ): Buffer {
+  ): Promise<Buffer> {
     const collectResult =
       this.fnSetCollectTimes(
         collectMode
@@ -446,10 +447,17 @@ export class HikvisionUsbFingerprintProvider
       '[HikvisionUSB] Place your finger on the scanner...'
     );
 
-    const result =
-      this.fnFpEnroll(
-        template
-      );
+    let result: number;
+    if (this.fnFpEnroll && typeof this.fnFpEnroll.async === 'function') {
+      result = await new Promise<number>((resolve, reject) => {
+        this.fnFpEnroll.async(template, (err: any, ret: number) => {
+          if (err) return reject(err);
+          resolve(ret);
+        });
+      });
+    } else {
+      result = this.fnFpEnroll(template);
+    }
 
     console.log(
       `[HikvisionUSB] FPModule_FpEnroll() = ${result}`
@@ -619,6 +627,14 @@ export class HikvisionUsbFingerprintProvider
         `[HikvisionUSB] Enrollment started: ${employeeId}, finger ${fingerNumber}`
       );
 
+      if (this.enrollTimeoutTimer) {
+        clearTimeout(this.enrollTimeoutTimer);
+      }
+      this.enrollTimeoutTimer = setTimeout(() => {
+        console.warn('[HikvisionUSB] Enrollment timeout guard triggered. Auto-canceling.');
+        this.cancel().catch(() => {});
+      }, 45000);
+
       return {
         success: true,
         message:
@@ -626,6 +642,10 @@ export class HikvisionUsbFingerprintProvider
       };
 
     } catch (error) {
+      if (this.enrollTimeoutTimer) {
+        clearTimeout(this.enrollTimeoutTimer);
+        this.enrollTimeoutTimer = null;
+      }
       this.closeDevice();
       this.releaseLock();
       throw error;
@@ -654,13 +674,18 @@ export class HikvisionUsbFingerprintProvider
       );
     }
 
+    if (this.enrollTimeoutTimer) {
+      clearTimeout(this.enrollTimeoutTimer);
+      this.enrollTimeoutTimer = null;
+    }
+
     try {
       if (!this.deviceOpen) {
         this.openDevice();
       }
 
       const template =
-        this.captureTemplate(
+        await this.captureTemplate(
           FP_ENROLL_MODE
         );
 
@@ -720,7 +745,7 @@ export class HikvisionUsbFingerprintProvider
       this.openDevice();
 
       const liveTemplate =
-        this.captureTemplate(
+        await this.captureTemplate(
           FP_MATCH_MODE
         );
 
@@ -803,7 +828,7 @@ export class HikvisionUsbFingerprintProvider
       this.openDevice();
 
       const liveTemplate =
-        this.captureTemplate(
+        await this.captureTemplate(
           FP_MATCH_MODE
         );
 
@@ -879,6 +904,10 @@ export class HikvisionUsbFingerprintProvider
    * ============================================================
    */
   async cancel() {
+    if (this.enrollTimeoutTimer) {
+      clearTimeout(this.enrollTimeoutTimer);
+      this.enrollTimeoutTimer = null;
+    }
     this.closeDevice();
     this.releaseLock();
 
