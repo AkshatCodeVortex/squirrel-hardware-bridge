@@ -12143,3 +12143,36 @@
 [2026-11-12T08:42:22.464Z] [INFO] [Bridge] Fetched 5 candidate(s) from backend
 [2026-11-12T08:42:22.464Z] [INFO] [Request req_1794472942414_6j9iv23] Matching against 5 candidate credentials
 [2026-11-12T08:42:27.639Z] [INFO] Client disconnected
+[2026-11-15T14:17:47.640Z] [INFO] 
+========================================
+ UPLODD HARDWARE BRIDGE v1.0.0
+========================================
+ Platform:    darwin/x64
+ Node.js:     v24.15.0
+ WebSocket:   ws://127.0.0.1:8765
+ Fingerprint: mock
+ Backend:     http://localhost:8080/api
+ App root:    /Users/akshat/Squirrel/Qkarts/squirrel-hardware-bridge
+ Log file:    /Users/akshat/Squirrel/Qkarts/squirrel-hardware-bridge/logs/bridge.log
+========================================
+
+[2026-11-15T14:17:47.643Z] [INFO] Starting Uplodd Hardware Bridge on ws://127.0.0.1:8765
+[2026-11-15T14:17:47.643Z] [INFO] Backend API endpoint configured: http://localhost:8080/api
+[2026-11-15T14:17:47.643Z] [INFO] Fingerprint mode: mock
+[2026-11-15T14:17:47.644Z] [INFO] [Bridge] Fingerprint mode: mock
+[2026-11-15T14:17:47.644Z] [INFO] [Bridge] Using MockFingerprintProvider — full POS testing without hardware
+[2026-11-15T14:17:47.653Z] [INFO] [Bridge] WebSocket server ready on ws://127.0.0.1:8765
+[2026-11-15T14:17:47.985Z] [INFO] Client connected from: 127.0.0.1
+[2026-11-15T14:17:48.902Z] [INFO] Client connected from: 127.0.0.1
+[2026-11-15T14:17:49.687Z] [INFO] Client connected from: 127.0.0.1
+[2026-11-15T14:17:56.936Z] [INFO] [Request req_1794752276933_g458cya] DeviceType: fingerprint | Action: fingerprint.cancel
+[2026-11-15T14:17:56.967Z] [INFO] [Request req_1794752276966_ilbqfxv] DeviceType: fingerprint | Action: fingerprint.cancel
+[2026-11-15T14:18:00.078Z] [INFO] [Request req_1794752280076_en57dvt] DeviceType: fingerprint | Action: fingerprint.enroll
+[2026-11-15T14:18:02.597Z] [INFO] [Request req_1794752282596_lowtt53] DeviceType: fingerprint | Action: fingerprint.cancel
+[2026-11-15T14:18:06.496Z] [INFO] [Request req_1794752286495_ewobyai] DeviceType: fingerprint | Action: fingerprint.cancel
+[2026-11-15T14:18:06.525Z] [INFO] [Request req_1794752286525_y87uhbc] DeviceType: fingerprint | Action: fingerprint.cancel
+[2026-11-15T14:18:58.087Z] [INFO] [Request req_1794752338085_xersad2] DeviceType: fingerprint | Action: fingerprint.cancel
+[2026-11-15T14:18:58.101Z] [INFO] [Request req_1794752338100_j7gjixi] DeviceType: fingerprint | Action: fingerprint.enroll
+[2026-11-15T14:19:01.770Z] [INFO] [Request req_1794752341769_wzcpu8r] DeviceType: fingerprint | Action: fingerprint.cancel
+[2026-11-15T14:19:08.886Z] [INFO] [Request req_1794752348885_dsr0rl6] DeviceType: fingerprint | Action: fingerprint.cancel
+[2026-11-15T14:19:08.914Z] [INFO] [Request req_1794752348913_pxgfam3] DeviceType: fingerprint | Action: fingerprint.cancel

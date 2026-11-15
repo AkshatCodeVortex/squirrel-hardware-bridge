@@ -606,6 +606,12 @@ export class HikvisionUsbFingerprintProvider
       );
     }
 
+    if (this.operationInProgress) {
+      console.log('[HikvisionUSB] Operation in progress during enrollStart — canceling prior operation to prioritize enrollment');
+      await this.cancel();
+      await new Promise((r) => setTimeout(r, 200));
+    }
+
     this.acquireLock();
 
     try {
@@ -739,6 +745,12 @@ export class HikvisionUsbFingerprintProvider
       );
     }
 
+    if (this.operationInProgress) {
+      console.log('[HikvisionUSB] Operation in progress during verify — canceling prior operation');
+      await this.cancel();
+      await new Promise((r) => setTimeout(r, 200));
+    }
+
     this.acquireLock();
 
     try {
@@ -815,6 +827,15 @@ export class HikvisionUsbFingerprintProvider
       !candidates ||
       candidates.length === 0
     ) {
+      return {
+        success: true,
+        matchedEmployeeId: null,
+        matchedCredentialReference: null,
+      };
+    }
+
+    if (this.operationInProgress) {
+      console.log('[HikvisionUSB] Scanner busy during background identify — yielding to active operation');
       return {
         success: true,
         matchedEmployeeId: null,
