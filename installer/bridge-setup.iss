@@ -96,6 +96,9 @@ Source: "{#DistDir}\launch.vbs";            DestDir: "{app}"; Flags: ignoreversi
 ; AfterInstall handles this so existing production config is never overwritten.
 Source: "{#DistDir}\config\.env.template";  DestDir: "{app}\config"; Flags: ignoreversion
 
+[Icons]
+Name: "{group}\Start Uplodd Hardware Bridge"; Filename: "{sys}\wscript.exe"; Parameters: """{app}\launch.vbs"""; WorkingDir: "{app}"
+
 [Code]
 var
   TokenPage: TInputQueryWizardPage;
@@ -208,18 +211,22 @@ var
   AppDir: String;
   TaskCmd: String;
   ResultCode: Integer;
+  TaskStarted: Boolean;
 begin
   AppDir  := ExpandConstant('{app}');
   // The task runs wscript.exe with launch.vbs (silent — no console window)
   // /F forces task creation even if it already exists
   TaskCmd := '/Create /F'
     + ' /TN "' + '{#TaskName}' + '"'
-    + ' /TR "wscript.exe \"\"' + AppDir + '\launch.vbs\"\""'
+    + ' /TR "wscript.exe \"' + AppDir + '\launch.vbs\""'
     + ' /SC ONLOGON'
     + ' /RL HIGHEST'
-    + ' /DELAY 0000:30';
+    + ' /IT'
+    + ' /DELAY 0000:10';
 
-  if not Exec('schtasks.exe', TaskCmd, '', SW_HIDE, ewWaitUntilTerminated, ResultCode) then
+  ResultCode := 0;
+  TaskStarted := Exec('schtasks.exe', TaskCmd, '', SW_HIDE, ewWaitUntilTerminated, ResultCode);
+  if (not TaskStarted) or (ResultCode <> 0) then
   begin
     Log('WARNING: Failed to create scheduled task (ResultCode=' + IntToStr(ResultCode) + ')');
     MsgBox('Warning: Could not create the automatic startup task.' + #13#10 +

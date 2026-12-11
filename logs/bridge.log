@@ -12176,3 +12176,1495 @@
 [2026-11-15T14:19:01.770Z] [INFO] [Request req_1794752341769_wzcpu8r] DeviceType: fingerprint | Action: fingerprint.cancel
 [2026-11-15T14:19:08.886Z] [INFO] [Request req_1794752348885_dsr0rl6] DeviceType: fingerprint | Action: fingerprint.cancel
 [2026-11-15T14:19:08.914Z] [INFO] [Request req_1794752348913_pxgfam3] DeviceType: fingerprint | Action: fingerprint.cancel
+[2026-11-15T15:46:21.542Z] [INFO] Client disconnected
+[2026-11-15T15:46:21.715Z] [INFO] Client disconnected
+[2026-11-15T15:46:21.716Z] [INFO] Client disconnected
+[2026-11-15T17:05:25.677Z] [INFO] Client connected from: 127.0.0.1
+[2026-11-15T17:05:25.693Z] [INFO] [Request req_1794762325661_jhxho7n] DeviceType: device | Action: device.status
+[2026-11-15T17:05:25.699Z] [INFO] [Request req_1794762325661_owo8b5n] DeviceType: device | Action: device.status
+[2026-11-15T17:05:25.747Z] [INFO] [Request req_1794762325746_hb4uhlt] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-15T17:05:25.909Z] [INFO] [Bridge] Fetched 5 candidate(s) from backend
+[2026-11-15T17:05:25.909Z] [INFO] [Request req_1794762325746_hb4uhlt] Matching against 5 candidate credentials
+[2026-11-15T17:05:26.914Z] [INFO] [Request req_1794762326913_o8u75hr] DeviceType: device | Action: device.status
+[2026-11-15T17:05:26.916Z] [INFO] [Request req_1794762326915_41i78hu] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-15T17:05:26.969Z] [INFO] [Bridge] Fetched 5 candidate(s) from backend
+[2026-11-15T17:05:26.970Z] [INFO] [Request req_1794762326915_41i78hu] Matching against 5 candidate credentials
+[2026-11-15T17:05:27.973Z] [INFO] [Request req_1794762327971_xxe9oba] DeviceType: device | Action: device.status
+[2026-11-15T17:05:27.975Z] [INFO] [Request req_1794762327974_ytwzvtn] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-15T17:05:28.024Z] [INFO] [Bridge] Fetched 5 candidate(s) from backend
+[2026-11-15T17:05:28.024Z] [INFO] [Request req_1794762327974_ytwzvtn] Matching against 5 candidate credentials
+[2026-11-15T17:05:29.028Z] [INFO] [Request req_1794762329027_eii0tho] DeviceType: device | Action: device.status
+[2026-11-15T17:05:29.031Z] [INFO] [Request req_1794762329030_gits9n8] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-15T17:05:29.157Z] [INFO] [Bridge] Fetched 5 candidate(s) from backend
+[2026-11-15T17:05:29.157Z] [INFO] [Request req_1794762329030_gits9n8] Matching against 5 candidate credentials
+[2026-11-15T17:05:30.161Z] [INFO] [Request req_1794762330160_kicn8hn] DeviceType: device | Action: device.status
+[2026-11-15T17:05:30.163Z] [INFO] [Request req_1794762330162_0g8cigz] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-15T17:05:30.243Z] [INFO] [Bridge] Fetched 5 candidate(s) from backend
+[2026-11-15T17:05:30.243Z] [INFO] [Request req_1794762330162_0g8cigz] Matching against 5 candidate credentials
+[2026-11-15T17:05:30.662Z] [INFO] [Request req_1794762330662_soclztl] DeviceType: device | Action: device.status
+[2026-11-15T17:05:31.247Z] [INFO] [Request req_1794762331245_pswc6z3] DeviceType: device | Action: device.status
+[2026-11-15T17:05:31.249Z] [INFO] [Request req_1794762331248_0ufhr4o] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-15T17:05:31.297Z] [INFO] [Bridge] Fetched 5 candidate(s) from backend
+[2026-11-15T17:05:31.298Z] [INFO] [Request req_1794762331248_0ufhr4o] Matching against 5 candidate credentials
+[2026-11-15T17:05:32.301Z] [INFO] [Request req_1794762332300_dvov711] DeviceType: device | Action: device.status
+[2026-11-15T17:05:32.303Z] [INFO] [Request req_1794762332302_q473b46] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-15T17:05:32.434Z] [INFO] [Bridge] Fetched 5 candidate(s) from backend
+[2026-11-15T17:05:32.435Z] [INFO] [Request req_1794762332302_q473b46] Matching against 5 candidate credentials
+[2026-11-15T17:05:33.184Z] [INFO] [Request req_1794762333183_v6m44pd] DeviceType: fingerprint | Action: fingerprint.cancel
+[2026-11-15T17:05:33.200Z] [INFO] Client disconnected
+[2026-11-15T17:05:38.609Z] [INFO] [Bridge] Received SIGINT — shutting down
+[2026-11-17T18:33:51.366Z] [INFO] 
+========================================
+ UPLODD HARDWARE BRIDGE v1.0.0
+========================================
+ Platform:    darwin/x64
+ Node.js:     v24.15.0
+ WebSocket:   ws://127.0.0.1:8765
+ Fingerprint: mock
+ Backend:     http://localhost:8080/api
+ App root:    /Users/akshat/Squirrel/Qkarts/squirrel-hardware-bridge
+ Log file:    /Users/akshat/Squirrel/Qkarts/squirrel-hardware-bridge/logs/bridge.log
+========================================
+
+[2026-11-17T18:33:51.369Z] [INFO] Starting Uplodd Hardware Bridge on ws://127.0.0.1:8765
+[2026-11-17T18:33:51.369Z] [INFO] Backend API endpoint configured: http://localhost:8080/api
+[2026-11-17T18:33:51.370Z] [INFO] Fingerprint mode: mock
+[2026-11-17T18:33:51.370Z] [INFO] [Bridge] Fingerprint mode: mock
+[2026-11-17T18:33:51.371Z] [INFO] [Bridge] Using MockFingerprintProvider — full POS testing without hardware
+[2026-11-17T18:33:51.386Z] [INFO] [Bridge] WebSocket server ready on ws://127.0.0.1:8765
+[2026-11-17T18:33:52.740Z] [INFO] Client connected from: 127.0.0.1
+[2026-11-17T18:33:52.756Z] [INFO] [Request req_1794940432713_2upm6ko] DeviceType: device | Action: device.status
+[2026-11-17T18:33:52.757Z] [INFO] [Request req_1794940432713_b8dchja] DeviceType: device | Action: device.status
+[2026-11-17T18:33:52.768Z] [INFO] [Request req_1794940432767_ierfz6i] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:33:53.701Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:33:53.701Z] [INFO] [Request req_1794940432767_ierfz6i] Matching against 2 candidate credentials
+[2026-11-17T18:33:54.603Z] [INFO] [Request req_1794940434602_66hf998] DeviceType: fingerprint | Action: fingerprint.cancel
+[2026-11-17T18:33:54.705Z] [INFO] [Request req_1794940434703_mez7ews] DeviceType: device | Action: device.status
+[2026-11-17T18:33:54.708Z] [INFO] [Request req_1794940434707_qwtlr3x] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:33:55.238Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:33:55.239Z] [INFO] [Request req_1794940434707_qwtlr3x] Matching against 2 candidate credentials
+[2026-11-17T18:33:55.411Z] [INFO] [Request req_1794940435409_h33fz12] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:33:55.463Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:33:55.463Z] [INFO] [Request req_1794940435409_h33fz12] Matching against 2 candidate credentials
+[2026-11-17T18:33:56.246Z] [INFO] [Request req_1794940436245_qepwapj] DeviceType: device | Action: device.status
+[2026-11-17T18:33:56.248Z] [INFO] [Request req_1794940436247_4jtaayq] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:33:56.324Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:33:56.325Z] [INFO] [Request req_1794940436247_4jtaayq] Matching against 2 candidate credentials
+[2026-11-17T18:33:56.802Z] [INFO] [Request req_1794940436801_mp87f48] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:33:56.856Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:33:56.856Z] [INFO] [Request req_1794940436801_mp87f48] Matching against 2 candidate credentials
+[2026-11-17T18:33:57.330Z] [INFO] [Request req_1794940437329_hcf4fu7] DeviceType: device | Action: device.status
+[2026-11-17T18:33:57.332Z] [INFO] [Request req_1794940437332_51q3yon] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:33:57.384Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:33:57.385Z] [INFO] [Request req_1794940437332_51q3yon] Matching against 2 candidate credentials
+[2026-11-17T18:33:57.714Z] [INFO] [Request req_1794940437714_egxbl5i] DeviceType: device | Action: device.status
+[2026-11-17T18:33:58.009Z] [INFO] [Request req_1794940438008_3mrweqg] DeviceType: fingerprint | Action: fingerprint.cancel
+[2026-11-17T18:33:58.389Z] [INFO] [Request req_1794940438388_wqlmi3p] DeviceType: device | Action: device.status
+[2026-11-17T18:33:58.390Z] [INFO] [Request req_1794940438390_kcmyd1p] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:33:58.441Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:33:58.441Z] [INFO] [Request req_1794940438390_kcmyd1p] Matching against 2 candidate credentials
+[2026-11-17T18:33:59.444Z] [INFO] [Request req_1794940439444_89h4yo5] DeviceType: device | Action: device.status
+[2026-11-17T18:33:59.445Z] [INFO] [Request req_1794940439445_ytrsnhj] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:33:59.497Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:33:59.498Z] [INFO] [Request req_1794940439445_ytrsnhj] Matching against 2 candidate credentials
+[2026-11-17T18:33:59.681Z] [INFO] Client disconnected
+[2026-11-17T18:34:00.257Z] [INFO] Client connected from: undefined
+[2026-11-17T18:34:00.257Z] [WARN] Access Denied: connection attempt from forbidden IP undefined
+[2026-11-17T18:34:00.263Z] [INFO] Client connected from: 127.0.0.1
+[2026-11-17T18:34:00.305Z] [INFO] [Request req_1794940440304_fiiq7em] DeviceType: device | Action: device.status
+[2026-11-17T18:34:00.306Z] [INFO] [Request req_1794940440304_crbz1mk] DeviceType: device | Action: device.status
+[2026-11-17T18:34:00.317Z] [INFO] [Request req_1794940440316_xdaf4fi] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:34:00.371Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:34:00.372Z] [INFO] [Request req_1794940440316_xdaf4fi] Matching against 2 candidate credentials
+[2026-11-17T18:34:01.396Z] [INFO] [Request req_1794940441395_g1ugp4e] DeviceType: device | Action: device.status
+[2026-11-17T18:34:01.398Z] [INFO] [Request req_1794940441397_l8g0xci] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:34:01.517Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:34:01.517Z] [INFO] [Request req_1794940441397_l8g0xci] Matching against 2 candidate credentials
+[2026-11-17T18:34:02.521Z] [INFO] [Request req_1794940442520_v2z1tgz] DeviceType: device | Action: device.status
+[2026-11-17T18:34:02.522Z] [INFO] [Request req_1794940442522_ugldleb] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:34:02.607Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:34:02.608Z] [INFO] [Request req_1794940442522_ugldleb] Matching against 2 candidate credentials
+[2026-11-17T18:34:03.611Z] [INFO] [Request req_1794940443610_wbv7iy8] DeviceType: device | Action: device.status
+[2026-11-17T18:34:03.613Z] [INFO] [Request req_1794940443612_a9ovg3f] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:34:03.665Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:34:03.666Z] [INFO] [Request req_1794940443612_a9ovg3f] Matching against 2 candidate credentials
+[2026-11-17T18:34:04.670Z] [INFO] [Request req_1794940444669_lqfiw16] DeviceType: device | Action: device.status
+[2026-11-17T18:34:04.671Z] [INFO] [Request req_1794940444671_m51v89k] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:34:04.725Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:34:04.726Z] [INFO] [Request req_1794940444671_m51v89k] Matching against 2 candidate credentials
+[2026-11-17T18:34:05.307Z] [INFO] [Request req_1794940445305_1w6bxzh] DeviceType: device | Action: device.status
+[2026-11-17T18:34:05.730Z] [INFO] [Request req_1794940445729_j4ks4n7] DeviceType: device | Action: device.status
+[2026-11-17T18:34:05.732Z] [INFO] [Request req_1794940445731_14j2vct] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:34:05.789Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:34:05.790Z] [INFO] [Request req_1794940445731_14j2vct] Matching against 2 candidate credentials
+[2026-11-17T18:34:06.793Z] [INFO] [Request req_1794940446792_hcni412] DeviceType: device | Action: device.status
+[2026-11-17T18:34:06.795Z] [INFO] [Request req_1794940446794_lo2cqpf] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:34:06.853Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:34:06.853Z] [INFO] [Request req_1794940446794_lo2cqpf] Matching against 2 candidate credentials
+[2026-11-17T18:34:07.856Z] [INFO] [Request req_1794940447855_3gpfem3] DeviceType: device | Action: device.status
+[2026-11-17T18:34:07.859Z] [INFO] [Request req_1794940447857_01y2pay] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:34:07.909Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:34:07.910Z] [INFO] [Request req_1794940447857_01y2pay] Matching against 2 candidate credentials
+[2026-11-17T18:34:08.913Z] [INFO] [Request req_1794940448912_b40m7ua] DeviceType: device | Action: device.status
+[2026-11-17T18:34:08.915Z] [INFO] [Request req_1794940448914_5qs9d3e] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:34:08.966Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:34:08.967Z] [INFO] [Request req_1794940448914_5qs9d3e] Matching against 2 candidate credentials
+[2026-11-17T18:34:09.972Z] [INFO] [Request req_1794940449971_cauedms] DeviceType: device | Action: device.status
+[2026-11-17T18:34:09.973Z] [INFO] [Request req_1794940449973_od5w10a] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:34:10.292Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:34:10.293Z] [INFO] [Request req_1794940449973_od5w10a] Matching against 2 candidate credentials
+[2026-11-17T18:34:10.305Z] [INFO] [Request req_1794940450304_50iqqak] DeviceType: device | Action: device.status
+[2026-11-17T18:34:11.298Z] [INFO] [Request req_1794940451296_876sei9] DeviceType: device | Action: device.status
+[2026-11-17T18:34:11.300Z] [INFO] [Request req_1794940451299_ba3fys3] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:34:11.382Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:34:11.382Z] [INFO] [Request req_1794940451299_ba3fys3] Matching against 2 candidate credentials
+[2026-11-17T18:34:12.385Z] [INFO] [Request req_1794940452384_mfettv8] DeviceType: device | Action: device.status
+[2026-11-17T18:34:12.387Z] [INFO] [Request req_1794940452386_zi1gbmf] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:34:12.520Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:34:12.521Z] [INFO] [Request req_1794940452386_zi1gbmf] Matching against 2 candidate credentials
+[2026-11-17T18:34:13.523Z] [INFO] [Request req_1794940453522_bgr532l] DeviceType: device | Action: device.status
+[2026-11-17T18:34:13.524Z] [INFO] [Request req_1794940453523_7gcyd41] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:34:13.610Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:34:13.610Z] [INFO] [Request req_1794940453523_7gcyd41] Matching against 2 candidate credentials
+[2026-11-17T18:34:14.614Z] [INFO] [Request req_1794940454613_n2d7faw] DeviceType: device | Action: device.status
+[2026-11-17T18:34:14.617Z] [INFO] [Request req_1794940454616_yjjgcor] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:34:14.673Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:34:14.674Z] [INFO] [Request req_1794940454616_yjjgcor] Matching against 2 candidate credentials
+[2026-11-17T18:34:15.306Z] [INFO] [Request req_1794940455305_m3at9nc] DeviceType: device | Action: device.status
+[2026-11-17T18:34:15.676Z] [INFO] [Request req_1794940455675_zdx2ltu] DeviceType: device | Action: device.status
+[2026-11-17T18:34:15.677Z] [INFO] [Request req_1794940455677_n8ttuzs] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:34:16.244Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:34:16.244Z] [INFO] [Request req_1794940455677_n8ttuzs] Matching against 2 candidate credentials
+[2026-11-17T18:34:17.251Z] [INFO] [Request req_1794940457250_0qgnowc] DeviceType: device | Action: device.status
+[2026-11-17T18:34:17.253Z] [INFO] [Request req_1794940457252_5zhlwa8] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:34:17.317Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:34:17.317Z] [INFO] [Request req_1794940457252_5zhlwa8] Matching against 2 candidate credentials
+[2026-11-17T18:34:18.321Z] [INFO] [Request req_1794940458320_8at9sbe] DeviceType: device | Action: device.status
+[2026-11-17T18:34:18.325Z] [INFO] [Request req_1794940458324_iqtxkac] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:34:18.376Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:34:18.377Z] [INFO] [Request req_1794940458324_iqtxkac] Matching against 2 candidate credentials
+[2026-11-17T18:34:19.381Z] [INFO] [Request req_1794940459380_8xwj4lz] DeviceType: device | Action: device.status
+[2026-11-17T18:34:19.382Z] [INFO] [Request req_1794940459382_ihqijsw] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:34:19.439Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:34:19.440Z] [INFO] [Request req_1794940459382_ihqijsw] Matching against 2 candidate credentials
+[2026-11-17T18:34:20.307Z] [INFO] [Request req_1794940460306_83udeil] DeviceType: device | Action: device.status
+[2026-11-17T18:34:20.442Z] [INFO] [Request req_1794940460441_19khnmm] DeviceType: device | Action: device.status
+[2026-11-17T18:34:20.444Z] [INFO] [Request req_1794940460443_lf36th8] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:34:20.496Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:34:20.496Z] [INFO] [Request req_1794940460443_lf36th8] Matching against 2 candidate credentials
+[2026-11-17T18:34:21.502Z] [INFO] [Request req_1794940461501_c860le1] DeviceType: device | Action: device.status
+[2026-11-17T18:34:21.504Z] [INFO] [Request req_1794940461503_89agtja] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:34:21.556Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:34:21.557Z] [INFO] [Request req_1794940461503_89agtja] Matching against 2 candidate credentials
+[2026-11-17T18:34:22.560Z] [INFO] [Request req_1794940462559_vhdkexq] DeviceType: device | Action: device.status
+[2026-11-17T18:34:22.561Z] [INFO] [Request req_1794940462561_c1nmm6q] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:34:22.613Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:34:22.614Z] [INFO] [Request req_1794940462561_c1nmm6q] Matching against 2 candidate credentials
+[2026-11-17T18:34:23.618Z] [INFO] [Request req_1794940463617_kwzd1sy] DeviceType: device | Action: device.status
+[2026-11-17T18:34:23.620Z] [INFO] [Request req_1794940463619_1hk2g76] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:34:23.674Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:34:23.675Z] [INFO] [Request req_1794940463619_1hk2g76] Matching against 2 candidate credentials
+[2026-11-17T18:34:24.677Z] [INFO] [Request req_1794940464677_f0tb8et] DeviceType: device | Action: device.status
+[2026-11-17T18:34:24.681Z] [INFO] [Request req_1794940464680_6er0eu3] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:34:24.833Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:34:24.834Z] [INFO] [Request req_1794940464680_6er0eu3] Matching against 2 candidate credentials
+[2026-11-17T18:34:25.306Z] [INFO] [Request req_1794940465305_c1wsdpm] DeviceType: device | Action: device.status
+[2026-11-17T18:34:25.836Z] [INFO] [Request req_1794940465835_zoy07t4] DeviceType: device | Action: device.status
+[2026-11-17T18:34:25.838Z] [INFO] [Request req_1794940465837_1ui1by1] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:34:25.904Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:34:25.905Z] [INFO] [Request req_1794940465837_1ui1by1] Matching against 2 candidate credentials
+[2026-11-17T18:34:26.909Z] [INFO] [Request req_1794940466907_y4iu5tc] DeviceType: device | Action: device.status
+[2026-11-17T18:34:26.912Z] [INFO] [Request req_1794940466911_9026yyw] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:34:26.967Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:34:26.967Z] [INFO] [Request req_1794940466911_9026yyw] Matching against 2 candidate credentials
+[2026-11-17T18:34:27.971Z] [INFO] [Request req_1794940467970_bxf17dj] DeviceType: device | Action: device.status
+[2026-11-17T18:34:27.974Z] [INFO] [Request req_1794940467973_iamfw80] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:34:28.025Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:34:28.026Z] [INFO] [Request req_1794940467973_iamfw80] Matching against 2 candidate credentials
+[2026-11-17T18:34:29.030Z] [INFO] [Request req_1794940469029_m2i6rf8] DeviceType: device | Action: device.status
+[2026-11-17T18:34:29.032Z] [INFO] [Request req_1794940469031_290ak5n] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:34:29.166Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:34:29.166Z] [INFO] [Request req_1794940469031_290ak5n] Matching against 2 candidate credentials
+[2026-11-17T18:34:30.169Z] [INFO] [Request req_1794940470168_9prswc0] DeviceType: device | Action: device.status
+[2026-11-17T18:34:30.172Z] [INFO] [Request req_1794940470171_yoq36x1] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:34:30.258Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:34:30.258Z] [INFO] [Request req_1794940470171_yoq36x1] Matching against 2 candidate credentials
+[2026-11-17T18:34:30.306Z] [INFO] [Request req_1794940470305_kstqt0r] DeviceType: device | Action: device.status
+[2026-11-17T18:34:31.262Z] [INFO] [Request req_1794940471261_3pshjpn] DeviceType: device | Action: device.status
+[2026-11-17T18:34:31.264Z] [INFO] [Request req_1794940471263_npwsji0] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:34:31.397Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:34:31.397Z] [INFO] [Request req_1794940471263_npwsji0] Matching against 2 candidate credentials
+[2026-11-17T18:34:32.400Z] [INFO] [Request req_1794940472400_gq37ony] DeviceType: device | Action: device.status
+[2026-11-17T18:34:32.402Z] [INFO] [Request req_1794940472401_0y5h9yq] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:34:32.486Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:34:32.486Z] [INFO] [Request req_1794940472401_0y5h9yq] Matching against 2 candidate credentials
+[2026-11-17T18:34:33.490Z] [INFO] [Request req_1794940473489_loz8h1k] DeviceType: device | Action: device.status
+[2026-11-17T18:34:33.491Z] [INFO] [Request req_1794940473490_v0nc414] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:34:33.541Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:34:33.541Z] [INFO] [Request req_1794940473490_v0nc414] Matching against 2 candidate credentials
+[2026-11-17T18:34:34.543Z] [INFO] [Request req_1794940474542_k5vycug] DeviceType: device | Action: device.status
+[2026-11-17T18:34:34.545Z] [INFO] [Request req_1794940474544_kgitvnb] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:34:34.597Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:34:34.597Z] [INFO] [Request req_1794940474544_kgitvnb] Matching against 2 candidate credentials
+[2026-11-17T18:34:35.306Z] [INFO] [Request req_1794940475305_lo0e26n] DeviceType: device | Action: device.status
+[2026-11-17T18:34:35.602Z] [INFO] [Request req_1794940475600_fm4ato9] DeviceType: device | Action: device.status
+[2026-11-17T18:34:35.604Z] [INFO] [Request req_1794940475603_cwbdbbz] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:34:35.658Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:34:35.659Z] [INFO] [Request req_1794940475603_cwbdbbz] Matching against 2 candidate credentials
+[2026-11-17T18:34:36.663Z] [INFO] [Request req_1794940476662_621p070] DeviceType: device | Action: device.status
+[2026-11-17T18:34:36.665Z] [INFO] [Request req_1794940476664_qkbxl9j] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:34:36.718Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:34:36.719Z] [INFO] [Request req_1794940476664_qkbxl9j] Matching against 2 candidate credentials
+[2026-11-17T18:34:37.722Z] [INFO] [Request req_1794940477721_qdsrp2j] DeviceType: device | Action: device.status
+[2026-11-17T18:34:37.724Z] [INFO] [Request req_1794940477724_gpp8p8w] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:34:37.776Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:34:37.777Z] [INFO] [Request req_1794940477724_gpp8p8w] Matching against 2 candidate credentials
+[2026-11-17T18:34:38.781Z] [INFO] [Request req_1794940478780_zyv288s] DeviceType: device | Action: device.status
+[2026-11-17T18:34:38.783Z] [INFO] [Request req_1794940478782_ncl2qhl] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:34:38.838Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:34:38.838Z] [INFO] [Request req_1794940478782_ncl2qhl] Matching against 2 candidate credentials
+[2026-11-17T18:34:39.842Z] [INFO] [Request req_1794940479840_5tsepl1] DeviceType: device | Action: device.status
+[2026-11-17T18:34:39.844Z] [INFO] [Request req_1794940479843_t5j51z5] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:34:40.305Z] [INFO] [Request req_1794940480304_qnce772] DeviceType: device | Action: device.status
+[2026-11-17T18:34:40.316Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:34:40.317Z] [INFO] [Request req_1794940479843_t5j51z5] Matching against 2 candidate credentials
+[2026-11-17T18:34:41.320Z] [INFO] [Request req_1794940481319_ax27auk] DeviceType: device | Action: device.status
+[2026-11-17T18:34:41.322Z] [INFO] [Request req_1794940481322_23tyx3e] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:34:41.497Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:34:41.498Z] [INFO] [Request req_1794940481322_23tyx3e] Matching against 2 candidate credentials
+[2026-11-17T18:34:42.502Z] [INFO] [Request req_1794940482501_hpj4lcg] DeviceType: device | Action: device.status
+[2026-11-17T18:34:42.503Z] [INFO] [Request req_1794940482503_3mm34mt] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:34:42.605Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:34:42.606Z] [INFO] [Request req_1794940482503_3mm34mt] Matching against 2 candidate credentials
+[2026-11-17T18:34:43.608Z] [INFO] [Request req_1794940483607_ykoslx6] DeviceType: device | Action: device.status
+[2026-11-17T18:34:43.609Z] [INFO] [Request req_1794940483609_u7ewh1s] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:34:43.986Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:34:43.987Z] [INFO] [Request req_1794940483609_u7ewh1s] Matching against 2 candidate credentials
+[2026-11-17T18:34:44.990Z] [INFO] [Request req_1794940484989_xt068ba] DeviceType: device | Action: device.status
+[2026-11-17T18:34:44.993Z] [INFO] [Request req_1794940484992_905q96j] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:34:45.170Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:34:45.171Z] [INFO] [Request req_1794940484992_905q96j] Matching against 2 candidate credentials
+[2026-11-17T18:34:45.306Z] [INFO] [Request req_1794940485305_t4ah21x] DeviceType: device | Action: device.status
+[2026-11-17T18:34:46.173Z] [INFO] [Request req_1794940486173_ydm5p81] DeviceType: device | Action: device.status
+[2026-11-17T18:34:46.175Z] [INFO] [Request req_1794940486174_uj4zswl] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:34:46.249Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:34:46.249Z] [INFO] [Request req_1794940486174_uj4zswl] Matching against 2 candidate credentials
+[2026-11-17T18:34:47.252Z] [INFO] [Request req_1794940487251_cwvnqms] DeviceType: device | Action: device.status
+[2026-11-17T18:34:47.253Z] [INFO] [Request req_1794940487253_c1cwyuc] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:34:47.312Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:34:47.313Z] [INFO] [Request req_1794940487253_c1cwyuc] Matching against 2 candidate credentials
+[2026-11-17T18:34:48.317Z] [INFO] [Request req_1794940488316_1d5o2c7] DeviceType: device | Action: device.status
+[2026-11-17T18:34:48.319Z] [INFO] [Request req_1794940488318_b5u6q1p] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:34:48.376Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:34:48.376Z] [INFO] [Request req_1794940488318_b5u6q1p] Matching against 2 candidate credentials
+[2026-11-17T18:34:49.380Z] [INFO] [Request req_1794940489379_c870749] DeviceType: device | Action: device.status
+[2026-11-17T18:34:49.382Z] [INFO] [Request req_1794940489381_qrcm7yk] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:34:49.438Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:34:49.438Z] [INFO] [Request req_1794940489381_qrcm7yk] Matching against 2 candidate credentials
+[2026-11-17T18:34:50.306Z] [INFO] [Request req_1794940490305_616ikoy] DeviceType: device | Action: device.status
+[2026-11-17T18:34:50.441Z] [INFO] [Request req_1794940490440_qr2sgic] DeviceType: device | Action: device.status
+[2026-11-17T18:34:50.444Z] [INFO] [Request req_1794940490442_0z4z27j] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:34:50.520Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:34:50.520Z] [INFO] [Request req_1794940490442_0z4z27j] Matching against 2 candidate credentials
+[2026-11-17T18:34:51.523Z] [INFO] [Request req_1794940491522_s89uqss] DeviceType: device | Action: device.status
+[2026-11-17T18:34:51.525Z] [INFO] [Request req_1794940491524_9nq93r8] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:34:51.577Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:34:51.578Z] [INFO] [Request req_1794940491524_9nq93r8] Matching against 2 candidate credentials
+[2026-11-17T18:34:52.582Z] [INFO] [Request req_1794940492581_vovblee] DeviceType: device | Action: device.status
+[2026-11-17T18:34:52.584Z] [INFO] [Request req_1794940492583_rm7nej5] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:34:52.645Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:34:52.646Z] [INFO] [Request req_1794940492583_rm7nej5] Matching against 2 candidate credentials
+[2026-11-17T18:34:53.649Z] [INFO] [Request req_1794940493648_lcsp5bj] DeviceType: device | Action: device.status
+[2026-11-17T18:34:53.650Z] [INFO] [Request req_1794940493649_ivu893k] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:34:53.699Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:34:53.699Z] [INFO] [Request req_1794940493649_ivu893k] Matching against 2 candidate credentials
+[2026-11-17T18:34:54.775Z] [INFO] [Request req_1794940494774_2379l02] DeviceType: device | Action: device.status
+[2026-11-17T18:34:54.776Z] [INFO] [Request req_1794940494775_u7tij1r] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:34:54.828Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:34:54.828Z] [INFO] [Request req_1794940494775_u7tij1r] Matching against 2 candidate credentials
+[2026-11-17T18:34:55.309Z] [INFO] [Request req_1794940495305_q7igt5y] DeviceType: device | Action: device.status
+[2026-11-17T18:34:55.832Z] [INFO] [Request req_1794940495832_69o4dqm] DeviceType: device | Action: device.status
+[2026-11-17T18:34:55.834Z] [INFO] [Request req_1794940495833_73l8m50] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:34:55.894Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:34:55.895Z] [INFO] [Request req_1794940495833_73l8m50] Matching against 2 candidate credentials
+[2026-11-17T18:34:56.900Z] [INFO] [Request req_1794940496898_l7opulg] DeviceType: device | Action: device.status
+[2026-11-17T18:34:56.903Z] [INFO] [Request req_1794940496901_g9jq7l0] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:34:56.954Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:34:56.955Z] [INFO] [Request req_1794940496901_g9jq7l0] Matching against 2 candidate credentials
+[2026-11-17T18:34:57.960Z] [INFO] [Request req_1794940497959_4nlfu8f] DeviceType: device | Action: device.status
+[2026-11-17T18:34:57.962Z] [INFO] [Request req_1794940497961_6orbxdy] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:34:58.015Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:34:58.015Z] [INFO] [Request req_1794940497961_6orbxdy] Matching against 2 candidate credentials
+[2026-11-17T18:34:58.826Z] [INFO] [Request req_1794940498824_dsev7lv] DeviceType: fingerprint | Action: fingerprint.cancel
+[2026-11-17T18:34:59.018Z] [INFO] [Request req_1794940499017_6kan0ty] DeviceType: device | Action: device.status
+[2026-11-17T18:34:59.020Z] [INFO] [Request req_1794940499020_qwdxhrz] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:34:59.072Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:34:59.072Z] [INFO] [Request req_1794940499020_qwdxhrz] Matching against 2 candidate credentials
+[2026-11-17T18:34:59.640Z] [INFO] [Request req_1794940499639_ya3ekhn] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:34:59.756Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:34:59.756Z] [INFO] [Request req_1794940499639_ya3ekhn] Matching against 2 candidate credentials
+[2026-11-17T18:35:00.076Z] [INFO] [Request req_1794940500076_btq5ddf] DeviceType: device | Action: device.status
+[2026-11-17T18:35:00.078Z] [INFO] [Request req_1794940500077_peij5wi] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:35:00.148Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:35:00.149Z] [INFO] [Request req_1794940500077_peij5wi] Matching against 2 candidate credentials
+[2026-11-17T18:35:00.306Z] [INFO] [Request req_1794940500305_08qur37] DeviceType: device | Action: device.status
+[2026-11-17T18:35:00.583Z] [INFO] [Request req_1794940500582_e0fvg0y] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:35:00.760Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:35:00.761Z] [INFO] [Request req_1794940500582_e0fvg0y] Matching against 2 candidate credentials
+[2026-11-17T18:35:01.153Z] [INFO] [Request req_1794940501151_3k2f36r] DeviceType: device | Action: device.status
+[2026-11-17T18:35:01.154Z] [INFO] [Request req_1794940501154_n4slki0] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:35:01.289Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:35:01.290Z] [INFO] [Request req_1794940501154_n4slki0] Matching against 2 candidate credentials
+[2026-11-17T18:35:01.370Z] [INFO] [Request req_1794940501369_cofbrh6] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:35:01.421Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:35:01.422Z] [INFO] [Request req_1794940501369_cofbrh6] Matching against 2 candidate credentials
+[2026-11-17T18:35:01.945Z] [INFO] [Request req_1794940501944_yid3s81] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:35:02.010Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:35:02.010Z] [INFO] [Request req_1794940501944_yid3s81] Matching against 2 candidate credentials
+[2026-11-17T18:35:02.303Z] [INFO] [Request req_1794940502302_kj14813] DeviceType: device | Action: device.status
+[2026-11-17T18:35:02.305Z] [INFO] [Request req_1794940502304_f4f2hhd] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:35:02.384Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:35:02.385Z] [INFO] [Request req_1794940502304_f4f2hhd] Matching against 2 candidate credentials
+[2026-11-17T18:35:02.512Z] [INFO] [Request req_1794940502511_5i5snb2] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:35:02.567Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:35:02.567Z] [INFO] [Request req_1794940502511_5i5snb2] Matching against 2 candidate credentials
+[2026-11-17T18:35:02.945Z] [INFO] [Request req_1794940502944_7aq4bt1] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:35:03.006Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:35:03.007Z] [INFO] [Request req_1794940502944_7aq4bt1] Matching against 2 candidate credentials
+[2026-11-17T18:35:03.226Z] [INFO] [Request req_1794940503225_2j2ryfz] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:35:03.280Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:35:03.280Z] [INFO] [Request req_1794940503225_2j2ryfz] Matching against 2 candidate credentials
+[2026-11-17T18:35:03.388Z] [INFO] [Request req_1794940503387_dnj52zx] DeviceType: device | Action: device.status
+[2026-11-17T18:35:03.389Z] [INFO] [Request req_1794940503389_fb5c4m0] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:35:03.440Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:35:03.440Z] [INFO] [Request req_1794940503389_fb5c4m0] Matching against 2 candidate credentials
+[2026-11-17T18:35:03.459Z] [INFO] [Request req_1794940503458_0zlst34] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:35:03.510Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:35:03.510Z] [INFO] [Request req_1794940503458_0zlst34] Matching against 2 candidate credentials
+[2026-11-17T18:35:03.676Z] [INFO] [Request req_1794940503675_42l504z] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:35:03.774Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:35:03.774Z] [INFO] [Request req_1794940503675_42l504z] Matching against 2 candidate credentials
+[2026-11-17T18:35:03.908Z] [INFO] [Request req_1794940503908_aplhu5v] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:35:03.961Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:35:03.961Z] [INFO] [Request req_1794940503908_aplhu5v] Matching against 2 candidate credentials
+[2026-11-17T18:35:04.094Z] [INFO] [Request req_1794940504093_yebbrhr] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:35:04.146Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:35:04.146Z] [INFO] [Request req_1794940504093_yebbrhr] Matching against 2 candidate credentials
+[2026-11-17T18:35:04.309Z] [INFO] [Request req_1794940504308_nn1bh6v] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:35:04.430Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:35:04.431Z] [INFO] [Request req_1794940504308_nn1bh6v] Matching against 2 candidate credentials
+[2026-11-17T18:35:04.445Z] [INFO] [Request req_1794940504445_5nb1q2t] DeviceType: device | Action: device.status
+[2026-11-17T18:35:04.446Z] [INFO] [Request req_1794940504446_z10jxv2] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:35:04.496Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:35:04.496Z] [INFO] [Request req_1794940504446_z10jxv2] Matching against 2 candidate credentials
+[2026-11-17T18:35:04.726Z] [INFO] [Request req_1794940504725_11qmj37] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:35:04.860Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:35:04.860Z] [INFO] [Request req_1794940504725_11qmj37] Matching against 2 candidate credentials
+[2026-11-17T18:35:05.145Z] [INFO] [Request req_1794940505144_pa75esl] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:35:05.199Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:35:05.199Z] [INFO] [Request req_1794940505144_pa75esl] Matching against 2 candidate credentials
+[2026-11-17T18:35:05.305Z] [INFO] [Request req_1794940505304_zzdsiy5] DeviceType: device | Action: device.status
+[2026-11-17T18:35:05.325Z] [INFO] [Request req_1794940505324_1agx2h8] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:35:05.376Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:35:05.377Z] [INFO] [Request req_1794940505324_1agx2h8] Matching against 2 candidate credentials
+[2026-11-17T18:35:05.499Z] [INFO] [Request req_1794940505498_yj00s1x] DeviceType: device | Action: device.status
+[2026-11-17T18:35:05.502Z] [INFO] [Request req_1794940505501_f25nhef] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:35:05.541Z] [INFO] [Request req_1794940505541_pj5w732] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:35:05.681Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:35:05.682Z] [INFO] [Request req_1794940505501_f25nhef] Matching against 2 candidate credentials
+[2026-11-17T18:35:06.684Z] [INFO] [Request req_1794940506683_c4j7or1] DeviceType: device | Action: device.status
+[2026-11-17T18:35:06.686Z] [INFO] [Request req_1794940506685_0jr7511] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:35:07.698Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:35:07.698Z] [INFO] [Request req_1794940505541_pj5w732] Matching against 2 candidate credentials
+[2026-11-17T18:35:08.120Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:35:08.121Z] [INFO] [Request req_1794940506685_0jr7511] Matching against 2 candidate credentials
+[2026-11-17T18:35:08.936Z] [INFO] [Request req_1794940508935_piyaz4u] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:35:09.125Z] [INFO] [Request req_1794940509123_vnvq7f2] DeviceType: device | Action: device.status
+[2026-11-17T18:35:09.127Z] [INFO] [Request req_1794940509127_qt09qca] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:35:09.151Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:35:09.152Z] [INFO] [Request req_1794940508935_piyaz4u] Matching against 2 candidate credentials
+[2026-11-17T18:35:09.408Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:35:09.409Z] [INFO] [Request req_1794940509127_qt09qca] Matching against 2 candidate credentials
+[2026-11-17T18:35:10.305Z] [INFO] [Request req_1794940510304_tf6prex] DeviceType: device | Action: device.status
+[2026-11-17T18:35:10.412Z] [INFO] [Request req_1794940510411_t02a9rm] DeviceType: device | Action: device.status
+[2026-11-17T18:35:10.415Z] [INFO] [Request req_1794940510414_n5kg8hd] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:35:10.467Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:35:10.468Z] [INFO] [Request req_1794940510414_n5kg8hd] Matching against 2 candidate credentials
+[2026-11-17T18:35:11.776Z] [INFO] [Request req_1794940511775_dsfjsqt] DeviceType: device | Action: device.status
+[2026-11-17T18:35:11.778Z] [INFO] [Request req_1794940511778_jiw7r6v] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:35:11.849Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:35:11.850Z] [INFO] [Request req_1794940511778_jiw7r6v] Matching against 2 candidate credentials
+[2026-11-17T18:35:13.776Z] [INFO] [Request req_1794940513775_ehn7ngu] DeviceType: device | Action: device.status
+[2026-11-17T18:35:13.779Z] [INFO] [Request req_1794940513778_689aa3f] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:35:13.915Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:35:13.916Z] [INFO] [Request req_1794940513778_689aa3f] Matching against 2 candidate credentials
+[2026-11-17T18:35:15.774Z] [INFO] [Request req_1794940515773_hxw2qu7] DeviceType: device | Action: device.status
+[2026-11-17T18:35:15.774Z] [INFO] [Request req_1794940515773_y0iofcg] DeviceType: device | Action: device.status
+[2026-11-17T18:35:15.775Z] [INFO] [Request req_1794940515775_l3iusqh] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:35:16.137Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:35:16.137Z] [INFO] [Request req_1794940515775_l3iusqh] Matching against 2 candidate credentials
+[2026-11-17T18:35:17.776Z] [INFO] [Request req_1794940517774_7d9uljn] DeviceType: device | Action: device.status
+[2026-11-17T18:35:17.778Z] [INFO] [Request req_1794940517777_lbwwt7q] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:35:17.833Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:35:17.834Z] [INFO] [Request req_1794940517777_lbwwt7q] Matching against 2 candidate credentials
+[2026-11-17T18:35:18.838Z] [INFO] [Request req_1794940518837_c6qi7t2] DeviceType: device | Action: device.status
+[2026-11-17T18:35:18.839Z] [INFO] [Request req_1794940518839_ne1qvx7] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:35:19.112Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:35:19.112Z] [INFO] [Request req_1794940518839_ne1qvx7] Matching against 2 candidate credentials
+[2026-11-17T18:35:20.010Z] [INFO] [Request req_1794940520009_tvuewu8] DeviceType: fingerprint | Action: fingerprint.cancel
+[2026-11-17T18:35:20.116Z] [INFO] [Request req_1794940520115_du34s8b] DeviceType: device | Action: device.status
+[2026-11-17T18:35:20.119Z] [INFO] [Request req_1794940520118_7y6razj] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:35:20.206Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:35:20.207Z] [INFO] [Request req_1794940520118_7y6razj] Matching against 2 candidate credentials
+[2026-11-17T18:35:20.306Z] [INFO] [Request req_1794940520305_fnzj1io] DeviceType: device | Action: device.status
+[2026-11-17T18:35:21.210Z] [INFO] [Request req_1794940521209_2zktayb] DeviceType: device | Action: device.status
+[2026-11-17T18:35:21.212Z] [INFO] [Request req_1794940521212_i1orjwr] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:35:21.266Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:35:21.268Z] [INFO] [Request req_1794940521212_i1orjwr] Matching against 2 candidate credentials
+[2026-11-17T18:35:22.272Z] [INFO] [Request req_1794940522271_5a2k3x0] DeviceType: device | Action: device.status
+[2026-11-17T18:35:22.274Z] [INFO] [Request req_1794940522274_y89sluu] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:35:22.328Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:35:22.329Z] [INFO] [Request req_1794940522274_y89sluu] Matching against 2 candidate credentials
+[2026-11-17T18:35:23.334Z] [INFO] [Request req_1794940523333_gcex9ah] DeviceType: device | Action: device.status
+[2026-11-17T18:35:23.337Z] [INFO] [Request req_1794940523336_qcz7mk3] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:35:23.388Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:35:23.388Z] [INFO] [Request req_1794940523336_qcz7mk3] Matching against 2 candidate credentials
+[2026-11-17T18:35:24.397Z] [INFO] [Request req_1794940524396_229f4kh] DeviceType: device | Action: device.status
+[2026-11-17T18:35:24.399Z] [INFO] [Request req_1794940524398_xao5thj] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:35:24.450Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:35:24.451Z] [INFO] [Request req_1794940524398_xao5thj] Matching against 2 candidate credentials
+[2026-11-17T18:35:25.306Z] [INFO] [Request req_1794940525305_90855co] DeviceType: device | Action: device.status
+[2026-11-17T18:35:25.456Z] [INFO] [Request req_1794940525454_w08zars] DeviceType: device | Action: device.status
+[2026-11-17T18:35:25.457Z] [INFO] [Request req_1794940525457_sr3cu3f] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:35:25.509Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:35:25.510Z] [INFO] [Request req_1794940525457_sr3cu3f] Matching against 2 candidate credentials
+[2026-11-17T18:35:26.514Z] [INFO] [Request req_1794940526513_9yscdae] DeviceType: device | Action: device.status
+[2026-11-17T18:35:26.517Z] [INFO] [Request req_1794940526516_jisosoz] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:35:26.578Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:35:26.579Z] [INFO] [Request req_1794940526516_jisosoz] Matching against 2 candidate credentials
+[2026-11-17T18:35:27.584Z] [INFO] [Request req_1794940527583_tdofmoj] DeviceType: device | Action: device.status
+[2026-11-17T18:35:27.585Z] [INFO] [Request req_1794940527585_rslapy8] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:35:27.643Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:35:27.643Z] [INFO] [Request req_1794940527585_rslapy8] Matching against 2 candidate credentials
+[2026-11-17T18:35:28.647Z] [INFO] [Request req_1794940528646_z1rckzj] DeviceType: device | Action: device.status
+[2026-11-17T18:35:28.648Z] [INFO] [Request req_1794940528647_mitc2s0] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:35:28.698Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:35:28.698Z] [INFO] [Request req_1794940528647_mitc2s0] Matching against 2 candidate credentials
+[2026-11-17T18:35:29.701Z] [INFO] [Request req_1794940529700_8lycj6m] DeviceType: device | Action: device.status
+[2026-11-17T18:35:29.703Z] [INFO] [Request req_1794940529702_6mvjnf9] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:35:29.755Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:35:29.756Z] [INFO] [Request req_1794940529702_6mvjnf9] Matching against 2 candidate credentials
+[2026-11-17T18:35:30.307Z] [INFO] [Request req_1794940530306_9ko1byl] DeviceType: device | Action: device.status
+[2026-11-17T18:35:30.763Z] [INFO] [Request req_1794940530762_7x1pt7e] DeviceType: device | Action: device.status
+[2026-11-17T18:35:30.766Z] [INFO] [Request req_1794940530765_kb7yax3] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:35:30.817Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:35:30.818Z] [INFO] [Request req_1794940530765_kb7yax3] Matching against 2 candidate credentials
+[2026-11-17T18:35:31.824Z] [INFO] [Request req_1794940531823_l5nvp7e] DeviceType: device | Action: device.status
+[2026-11-17T18:35:31.827Z] [INFO] [Request req_1794940531826_sfdhacs] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:35:31.888Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:35:31.889Z] [INFO] [Request req_1794940531826_sfdhacs] Matching against 2 candidate credentials
+[2026-11-17T18:35:32.892Z] [INFO] [Request req_1794940532891_wyg9db7] DeviceType: device | Action: device.status
+[2026-11-17T18:35:32.897Z] [INFO] [Request req_1794940532896_1fh4jox] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:35:32.949Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:35:32.950Z] [INFO] [Request req_1794940532896_1fh4jox] Matching against 2 candidate credentials
+[2026-11-17T18:35:33.954Z] [INFO] [Request req_1794940533953_lyiutqt] DeviceType: device | Action: device.status
+[2026-11-17T18:35:33.956Z] [INFO] [Request req_1794940533956_yipund5] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:35:34.007Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:35:34.008Z] [INFO] [Request req_1794940533956_yipund5] Matching against 2 candidate credentials
+[2026-11-17T18:35:35.011Z] [INFO] [Request req_1794940535010_tq9x023] DeviceType: device | Action: device.status
+[2026-11-17T18:35:35.014Z] [INFO] [Request req_1794940535013_n19yyn9] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:35:35.083Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:35:35.083Z] [INFO] [Request req_1794940535013_n19yyn9] Matching against 2 candidate credentials
+[2026-11-17T18:35:35.307Z] [INFO] [Request req_1794940535306_2ebuiqf] DeviceType: device | Action: device.status
+[2026-11-17T18:35:36.085Z] [INFO] [Request req_1794940536085_i4a76t0] DeviceType: device | Action: device.status
+[2026-11-17T18:35:36.087Z] [INFO] [Request req_1794940536087_sk434yx] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:35:36.817Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:35:36.818Z] [INFO] [Request req_1794940536087_sk434yx] Matching against 2 candidate credentials
+[2026-11-17T18:35:37.823Z] [INFO] [Request req_1794940537822_xjwzfr7] DeviceType: device | Action: device.status
+[2026-11-17T18:35:37.825Z] [INFO] [Request req_1794940537824_fmn2j8o] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:35:37.878Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:35:37.879Z] [INFO] [Request req_1794940537824_fmn2j8o] Matching against 2 candidate credentials
+[2026-11-17T18:35:38.882Z] [INFO] [Request req_1794940538881_ezfkevn] DeviceType: device | Action: device.status
+[2026-11-17T18:35:38.884Z] [INFO] [Request req_1794940538883_gcnpk3a] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:35:38.937Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:35:38.938Z] [INFO] [Request req_1794940538883_gcnpk3a] Matching against 2 candidate credentials
+[2026-11-17T18:35:39.941Z] [INFO] [Request req_1794940539940_ggiaa91] DeviceType: device | Action: device.status
+[2026-11-17T18:35:39.942Z] [INFO] [Request req_1794940539941_hz80o3v] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:35:39.993Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:35:39.994Z] [INFO] [Request req_1794940539941_hz80o3v] Matching against 2 candidate credentials
+[2026-11-17T18:35:40.306Z] [INFO] [Request req_1794940540305_1pyn2bp] DeviceType: device | Action: device.status
+[2026-11-17T18:35:40.997Z] [INFO] [Request req_1794940540995_gg45whe] DeviceType: device | Action: device.status
+[2026-11-17T18:35:40.999Z] [INFO] [Request req_1794940540998_y7lzz6e] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:35:41.134Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:35:41.135Z] [INFO] [Request req_1794940540998_y7lzz6e] Matching against 2 candidate credentials
+[2026-11-17T18:35:42.139Z] [INFO] [Request req_1794940542138_jcijdy3] DeviceType: device | Action: device.status
+[2026-11-17T18:35:42.142Z] [INFO] [Request req_1794940542141_45sr1cf] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:35:42.227Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:35:42.227Z] [INFO] [Request req_1794940542141_45sr1cf] Matching against 2 candidate credentials
+[2026-11-17T18:35:43.230Z] [INFO] [Request req_1794940543229_6q4ffym] DeviceType: device | Action: device.status
+[2026-11-17T18:35:43.233Z] [INFO] [Request req_1794940543232_gidom9p] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:35:43.291Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:35:43.291Z] [INFO] [Request req_1794940543232_gidom9p] Matching against 2 candidate credentials
+[2026-11-17T18:35:44.295Z] [INFO] [Request req_1794940544294_ndcdr2e] DeviceType: device | Action: device.status
+[2026-11-17T18:35:44.298Z] [INFO] [Request req_1794940544297_4n2vxse] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:35:44.349Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:35:44.349Z] [INFO] [Request req_1794940544297_4n2vxse] Matching against 2 candidate credentials
+[2026-11-17T18:35:45.307Z] [INFO] [Request req_1794940545306_5j50nqu] DeviceType: device | Action: device.status
+[2026-11-17T18:35:45.355Z] [INFO] [Request req_1794940545354_c6k25b0] DeviceType: device | Action: device.status
+[2026-11-17T18:35:45.358Z] [INFO] [Request req_1794940545357_jl2vmin] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:35:45.410Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:35:45.410Z] [INFO] [Request req_1794940545357_jl2vmin] Matching against 2 candidate credentials
+[2026-11-17T18:35:46.415Z] [INFO] [Request req_1794940546413_onzoby9] DeviceType: device | Action: device.status
+[2026-11-17T18:35:46.418Z] [INFO] [Request req_1794940546417_3depkfd] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:35:46.469Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:35:46.470Z] [INFO] [Request req_1794940546417_3depkfd] Matching against 2 candidate credentials
+[2026-11-17T18:35:47.473Z] [INFO] [Request req_1794940547472_2htlnb1] DeviceType: device | Action: device.status
+[2026-11-17T18:35:47.474Z] [INFO] [Request req_1794940547473_hkmg7ma] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:35:47.525Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:35:47.526Z] [INFO] [Request req_1794940547473_hkmg7ma] Matching against 2 candidate credentials
+[2026-11-17T18:35:48.530Z] [INFO] [Request req_1794940548529_ns3pdmn] DeviceType: device | Action: device.status
+[2026-11-17T18:35:48.531Z] [INFO] [Request req_1794940548530_hh8u09i] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:35:48.594Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:35:48.595Z] [INFO] [Request req_1794940548530_hh8u09i] Matching against 2 candidate credentials
+[2026-11-17T18:35:49.598Z] [INFO] [Request req_1794940549597_x01s1fw] DeviceType: device | Action: device.status
+[2026-11-17T18:35:49.600Z] [INFO] [Request req_1794940549599_iiq9vjq] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:35:49.675Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:35:49.676Z] [INFO] [Request req_1794940549599_iiq9vjq] Matching against 2 candidate credentials
+[2026-11-17T18:35:50.305Z] [INFO] [Request req_1794940550304_fco32n0] DeviceType: device | Action: device.status
+[2026-11-17T18:35:50.679Z] [INFO] [Request req_1794940550678_f44twlx] DeviceType: device | Action: device.status
+[2026-11-17T18:35:50.681Z] [INFO] [Request req_1794940550681_3y16r3v] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:35:50.739Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:35:50.740Z] [INFO] [Request req_1794940550681_3y16r3v] Matching against 2 candidate credentials
+[2026-11-17T18:35:51.747Z] [INFO] [Request req_1794940551745_9enke85] DeviceType: device | Action: device.status
+[2026-11-17T18:35:51.749Z] [INFO] [Request req_1794940551748_u9cukoe] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:35:51.812Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:35:51.813Z] [INFO] [Request req_1794940551748_u9cukoe] Matching against 2 candidate credentials
+[2026-11-17T18:35:52.817Z] [INFO] [Request req_1794940552815_ektsvcd] DeviceType: device | Action: device.status
+[2026-11-17T18:35:52.819Z] [INFO] [Request req_1794940552818_ntvnz3a] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:35:52.874Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:35:52.875Z] [INFO] [Request req_1794940552818_ntvnz3a] Matching against 2 candidate credentials
+[2026-11-17T18:35:53.878Z] [INFO] [Request req_1794940553877_tmodh3v] DeviceType: device | Action: device.status
+[2026-11-17T18:35:53.880Z] [INFO] [Request req_1794940553879_ci2s082] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:35:53.938Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:35:53.938Z] [INFO] [Request req_1794940553879_ci2s082] Matching against 2 candidate credentials
+[2026-11-17T18:35:54.942Z] [INFO] [Request req_1794940554941_5jg0hgn] DeviceType: device | Action: device.status
+[2026-11-17T18:35:54.944Z] [INFO] [Request req_1794940554943_z7rf058] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:35:54.996Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:35:54.996Z] [INFO] [Request req_1794940554943_z7rf058] Matching against 2 candidate credentials
+[2026-11-17T18:35:55.307Z] [INFO] [Request req_1794940555305_2t1xpcn] DeviceType: device | Action: device.status
+[2026-11-17T18:35:56.001Z] [INFO] [Request req_1794940556000_ia6kl32] DeviceType: device | Action: device.status
+[2026-11-17T18:35:56.003Z] [INFO] [Request req_1794940556002_h37f5dk] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:35:56.054Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:35:56.054Z] [INFO] [Request req_1794940556002_h37f5dk] Matching against 2 candidate credentials
+[2026-11-17T18:35:57.060Z] [INFO] [Request req_1794940557059_h2xp58a] DeviceType: device | Action: device.status
+[2026-11-17T18:35:57.062Z] [INFO] [Request req_1794940557061_gqlyecy] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:35:57.113Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:35:57.113Z] [INFO] [Request req_1794940557061_gqlyecy] Matching against 2 candidate credentials
+[2026-11-17T18:35:58.118Z] [INFO] [Request req_1794940558117_daqlvbz] DeviceType: device | Action: device.status
+[2026-11-17T18:35:58.121Z] [INFO] [Request req_1794940558120_ri7feyr] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:35:58.179Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:35:58.180Z] [INFO] [Request req_1794940558120_ri7feyr] Matching against 2 candidate credentials
+[2026-11-17T18:35:59.183Z] [INFO] [Request req_1794940559182_0m3govh] DeviceType: device | Action: device.status
+[2026-11-17T18:35:59.186Z] [INFO] [Request req_1794940559185_9na7fw5] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:35:59.241Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:35:59.241Z] [INFO] [Request req_1794940559185_9na7fw5] Matching against 2 candidate credentials
+[2026-11-17T18:36:00.245Z] [INFO] [Request req_1794940560243_bl3xsth] DeviceType: device | Action: device.status
+[2026-11-17T18:36:00.247Z] [INFO] [Request req_1794940560246_0wzik8f] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:36:00.301Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:36:00.302Z] [INFO] [Request req_1794940560246_0wzik8f] Matching against 2 candidate credentials
+[2026-11-17T18:36:00.306Z] [INFO] [Request req_1794940560304_77sln1b] DeviceType: device | Action: device.status
+[2026-11-17T18:36:01.305Z] [INFO] [Request req_1794940561304_w23ywh8] DeviceType: device | Action: device.status
+[2026-11-17T18:36:01.307Z] [INFO] [Request req_1794940561307_53u2rpo] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:36:01.444Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:36:01.444Z] [INFO] [Request req_1794940561307_53u2rpo] Matching against 2 candidate credentials
+[2026-11-17T18:36:02.448Z] [INFO] [Request req_1794940562447_12ewj4f] DeviceType: device | Action: device.status
+[2026-11-17T18:36:02.450Z] [INFO] [Request req_1794940562449_mk5eepw] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:36:02.542Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:36:02.544Z] [INFO] [Request req_1794940562449_mk5eepw] Matching against 2 candidate credentials
+[2026-11-17T18:36:03.546Z] [INFO] [Request req_1794940563546_xs3f6k6] DeviceType: device | Action: device.status
+[2026-11-17T18:36:03.547Z] [INFO] [Request req_1794940563547_lqn0chq] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:36:03.671Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:36:03.671Z] [INFO] [Request req_1794940563547_lqn0chq] Matching against 2 candidate credentials
+[2026-11-17T18:36:04.675Z] [INFO] [Request req_1794940564674_2xt8ujz] DeviceType: device | Action: device.status
+[2026-11-17T18:36:04.678Z] [INFO] [Request req_1794940564677_66m11k0] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:36:04.777Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:36:04.777Z] [INFO] [Request req_1794940564677_66m11k0] Matching against 2 candidate credentials
+[2026-11-17T18:36:05.306Z] [INFO] [Request req_1794940565305_h0ac53u] DeviceType: device | Action: device.status
+[2026-11-17T18:36:05.780Z] [INFO] [Request req_1794940565779_irf3ttt] DeviceType: device | Action: device.status
+[2026-11-17T18:36:05.782Z] [INFO] [Request req_1794940565781_e80qoek] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:36:05.833Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:36:05.834Z] [INFO] [Request req_1794940565781_e80qoek] Matching against 2 candidate credentials
+[2026-11-17T18:36:06.838Z] [INFO] [Request req_1794940566837_84wjkv0] DeviceType: device | Action: device.status
+[2026-11-17T18:36:06.840Z] [INFO] [Request req_1794940566839_zy1gp9i] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:36:06.921Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:36:06.922Z] [INFO] [Request req_1794940566839_zy1gp9i] Matching against 2 candidate credentials
+[2026-11-17T18:36:07.925Z] [INFO] [Request req_1794940567924_mn04130] DeviceType: device | Action: device.status
+[2026-11-17T18:36:07.927Z] [INFO] [Request req_1794940567926_k4jdhyt] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:36:07.981Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:36:07.982Z] [INFO] [Request req_1794940567926_k4jdhyt] Matching against 2 candidate credentials
+[2026-11-17T18:36:08.986Z] [INFO] [Request req_1794940568985_9o6284q] DeviceType: device | Action: device.status
+[2026-11-17T18:36:08.989Z] [INFO] [Request req_1794940568989_4thjsky] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:36:09.043Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:36:09.043Z] [INFO] [Request req_1794940568989_4thjsky] Matching against 2 candidate credentials
+[2026-11-17T18:36:10.047Z] [INFO] [Request req_1794940570046_f7twugi] DeviceType: device | Action: device.status
+[2026-11-17T18:36:10.049Z] [INFO] [Request req_1794940570049_9ze9er0] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:36:10.100Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:36:10.100Z] [INFO] [Request req_1794940570049_9ze9er0] Matching against 2 candidate credentials
+[2026-11-17T18:36:10.306Z] [INFO] [Request req_1794940570305_34c9hou] DeviceType: device | Action: device.status
+[2026-11-17T18:36:11.103Z] [INFO] [Request req_1794940571102_7gakznk] DeviceType: device | Action: device.status
+[2026-11-17T18:36:11.105Z] [INFO] [Request req_1794940571104_kw867ba] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:36:11.157Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:36:11.157Z] [INFO] [Request req_1794940571104_kw867ba] Matching against 2 candidate credentials
+[2026-11-17T18:36:12.162Z] [INFO] [Request req_1794940572160_15la6uv] DeviceType: device | Action: device.status
+[2026-11-17T18:36:12.165Z] [INFO] [Request req_1794940572164_4qd2m10] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:36:12.218Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:36:12.218Z] [INFO] [Request req_1794940572164_4qd2m10] Matching against 2 candidate credentials
+[2026-11-17T18:36:13.221Z] [INFO] [Request req_1794940573220_3twzi09] DeviceType: device | Action: device.status
+[2026-11-17T18:36:13.224Z] [INFO] [Request req_1794940573223_1bhv54x] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:36:13.442Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:36:13.442Z] [INFO] [Request req_1794940573223_1bhv54x] Matching against 2 candidate credentials
+[2026-11-17T18:36:14.446Z] [INFO] [Request req_1794940574445_gh9lvl9] DeviceType: device | Action: device.status
+[2026-11-17T18:36:14.449Z] [INFO] [Request req_1794940574448_zwqdngd] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:36:14.504Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:36:14.504Z] [INFO] [Request req_1794940574448_zwqdngd] Matching against 2 candidate credentials
+[2026-11-17T18:36:15.306Z] [INFO] [Request req_1794940575306_y49m55b] DeviceType: device | Action: device.status
+[2026-11-17T18:36:15.507Z] [INFO] [Request req_1794940575506_34qiv4i] DeviceType: device | Action: device.status
+[2026-11-17T18:36:15.509Z] [INFO] [Request req_1794940575508_e22p9tp] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:36:15.561Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:36:15.561Z] [INFO] [Request req_1794940575508_e22p9tp] Matching against 2 candidate credentials
+[2026-11-17T18:36:16.566Z] [INFO] [Request req_1794940576565_xlsznul] DeviceType: device | Action: device.status
+[2026-11-17T18:36:16.567Z] [INFO] [Request req_1794940576567_we73d03] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:36:16.621Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:36:16.621Z] [INFO] [Request req_1794940576567_we73d03] Matching against 2 candidate credentials
+[2026-11-17T18:36:17.625Z] [INFO] [Request req_1794940577623_4bltcf0] DeviceType: device | Action: device.status
+[2026-11-17T18:36:17.627Z] [INFO] [Request req_1794940577626_pyeuhb1] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:36:17.681Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:36:17.682Z] [INFO] [Request req_1794940577626_pyeuhb1] Matching against 2 candidate credentials
+[2026-11-17T18:36:18.684Z] [INFO] [Request req_1794940578683_6kq66mx] DeviceType: device | Action: device.status
+[2026-11-17T18:36:18.686Z] [INFO] [Request req_1794940578685_l07hb5y] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:36:18.738Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:36:18.739Z] [INFO] [Request req_1794940578685_l07hb5y] Matching against 2 candidate credentials
+[2026-11-17T18:36:19.742Z] [INFO] [Request req_1794940579741_mzqy8h3] DeviceType: device | Action: device.status
+[2026-11-17T18:36:19.744Z] [INFO] [Request req_1794940579743_dod3qx8] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:36:19.793Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:36:19.794Z] [INFO] [Request req_1794940579743_dod3qx8] Matching against 2 candidate credentials
+[2026-11-17T18:36:20.305Z] [INFO] [Request req_1794940580304_9lzz7op] DeviceType: device | Action: device.status
+[2026-11-17T18:36:20.797Z] [INFO] [Request req_1794940580796_4o3z047] DeviceType: device | Action: device.status
+[2026-11-17T18:36:20.800Z] [INFO] [Request req_1794940580799_2zq0yyq] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:36:20.855Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:36:20.855Z] [INFO] [Request req_1794940580799_2zq0yyq] Matching against 2 candidate credentials
+[2026-11-17T18:36:21.860Z] [INFO] [Request req_1794940581859_6vw3bpo] DeviceType: device | Action: device.status
+[2026-11-17T18:36:21.863Z] [INFO] [Request req_1794940581862_k8evdtc] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:36:21.916Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:36:21.917Z] [INFO] [Request req_1794940581862_k8evdtc] Matching against 2 candidate credentials
+[2026-11-17T18:36:22.924Z] [INFO] [Request req_1794940582923_8x3yikv] DeviceType: device | Action: device.status
+[2026-11-17T18:36:22.926Z] [INFO] [Request req_1794940582925_z28b6hv] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:36:22.979Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:36:22.980Z] [INFO] [Request req_1794940582925_z28b6hv] Matching against 2 candidate credentials
+[2026-11-17T18:36:23.984Z] [INFO] [Request req_1794940583982_wdmdwal] DeviceType: device | Action: device.status
+[2026-11-17T18:36:23.986Z] [INFO] [Request req_1794940583985_9eybc1c] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:36:24.037Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:36:24.037Z] [INFO] [Request req_1794940583985_9eybc1c] Matching against 2 candidate credentials
+[2026-11-17T18:36:25.041Z] [INFO] [Request req_1794940585040_hmj5861] DeviceType: device | Action: device.status
+[2026-11-17T18:36:25.043Z] [INFO] [Request req_1794940585043_vocvdlw] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:36:25.176Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:36:25.177Z] [INFO] [Request req_1794940585043_vocvdlw] Matching against 2 candidate credentials
+[2026-11-17T18:36:25.307Z] [INFO] [Request req_1794940585305_2ktpypt] DeviceType: device | Action: device.status
+[2026-11-17T18:36:26.179Z] [INFO] [Request req_1794940586178_mmkxdw3] DeviceType: device | Action: device.status
+[2026-11-17T18:36:26.181Z] [INFO] [Request req_1794940586181_5rjsq9m] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:36:26.268Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:36:26.269Z] [INFO] [Request req_1794940586181_5rjsq9m] Matching against 2 candidate credentials
+[2026-11-17T18:36:27.273Z] [INFO] [Request req_1794940587272_0jm26fk] DeviceType: device | Action: device.status
+[2026-11-17T18:36:27.275Z] [INFO] [Request req_1794940587274_30i12x2] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:36:27.343Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:36:27.344Z] [INFO] [Request req_1794940587274_30i12x2] Matching against 2 candidate credentials
+[2026-11-17T18:36:28.351Z] [INFO] [Request req_1794940588350_rwxj337] DeviceType: device | Action: device.status
+[2026-11-17T18:36:28.353Z] [INFO] [Request req_1794940588352_3h3mthf] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:36:28.412Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:36:28.412Z] [INFO] [Request req_1794940588352_3h3mthf] Matching against 2 candidate credentials
+[2026-11-17T18:36:29.416Z] [INFO] [Request req_1794940589415_if601yn] DeviceType: device | Action: device.status
+[2026-11-17T18:36:29.418Z] [INFO] [Request req_1794940589417_odmrodv] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:36:29.469Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:36:29.469Z] [INFO] [Request req_1794940589417_odmrodv] Matching against 2 candidate credentials
+[2026-11-17T18:36:30.305Z] [INFO] [Request req_1794940590304_qusurc8] DeviceType: device | Action: device.status
+[2026-11-17T18:36:30.475Z] [INFO] [Request req_1794940590473_yulumah] DeviceType: device | Action: device.status
+[2026-11-17T18:36:30.476Z] [INFO] [Request req_1794940590476_f3d2w8i] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:36:30.580Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:36:30.580Z] [INFO] [Request req_1794940590476_f3d2w8i] Matching against 2 candidate credentials
+[2026-11-17T18:36:31.583Z] [INFO] [Request req_1794940591582_tt7vohq] DeviceType: device | Action: device.status
+[2026-11-17T18:36:31.585Z] [INFO] [Request req_1794940591584_l3bhohh] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:36:31.651Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:36:31.651Z] [INFO] [Request req_1794940591584_l3bhohh] Matching against 2 candidate credentials
+[2026-11-17T18:36:32.655Z] [INFO] [Request req_1794940592654_e6yxy4e] DeviceType: device | Action: device.status
+[2026-11-17T18:36:32.656Z] [INFO] [Request req_1794940592656_hpjdak0] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:36:32.710Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:36:32.710Z] [INFO] [Request req_1794940592656_hpjdak0] Matching against 2 candidate credentials
+[2026-11-17T18:36:33.714Z] [INFO] [Request req_1794940593712_vhdp28m] DeviceType: device | Action: device.status
+[2026-11-17T18:36:33.717Z] [INFO] [Request req_1794940593716_galin6j] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:36:33.769Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:36:33.769Z] [INFO] [Request req_1794940593716_galin6j] Matching against 2 candidate credentials
+[2026-11-17T18:36:34.774Z] [INFO] [Request req_1794940594773_bxv7jjy] DeviceType: device | Action: device.status
+[2026-11-17T18:36:34.777Z] [INFO] [Request req_1794940594776_wd8x7s3] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:36:34.825Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:36:34.825Z] [INFO] [Request req_1794940594776_wd8x7s3] Matching against 2 candidate credentials
+[2026-11-17T18:36:35.307Z] [INFO] [Request req_1794940595305_j5jzbvy] DeviceType: device | Action: device.status
+[2026-11-17T18:36:35.828Z] [INFO] [Request req_1794940595827_t6pvy51] DeviceType: device | Action: device.status
+[2026-11-17T18:36:35.830Z] [INFO] [Request req_1794940595829_7ualau2] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:36:35.879Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:36:35.879Z] [INFO] [Request req_1794940595829_7ualau2] Matching against 2 candidate credentials
+[2026-11-17T18:36:36.882Z] [INFO] [Request req_1794940596881_sw1hi6e] DeviceType: device | Action: device.status
+[2026-11-17T18:36:36.885Z] [INFO] [Request req_1794940596883_ejgftfk] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:36:36.936Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:36:36.937Z] [INFO] [Request req_1794940596883_ejgftfk] Matching against 2 candidate credentials
+[2026-11-17T18:36:37.961Z] [INFO] [Request req_1794940597945_b2npit1] DeviceType: device | Action: device.status
+[2026-11-17T18:36:37.967Z] [INFO] [Request req_1794940597964_79vqnxp] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:36:38.019Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:36:38.020Z] [INFO] [Request req_1794940597964_79vqnxp] Matching against 2 candidate credentials
+[2026-11-17T18:36:39.023Z] [INFO] [Request req_1794940599022_uprvnul] DeviceType: device | Action: device.status
+[2026-11-17T18:36:39.025Z] [INFO] [Request req_1794940599024_jrukz0l] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:36:39.087Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:36:39.087Z] [INFO] [Request req_1794940599024_jrukz0l] Matching against 2 candidate credentials
+[2026-11-17T18:36:40.090Z] [INFO] [Request req_1794940600090_3g8bdxg] DeviceType: device | Action: device.status
+[2026-11-17T18:36:40.092Z] [INFO] [Request req_1794940600091_glc0y4s] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:36:40.143Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:36:40.144Z] [INFO] [Request req_1794940600091_glc0y4s] Matching against 2 candidate credentials
+[2026-11-17T18:36:40.305Z] [INFO] [Request req_1794940600304_udazl1r] DeviceType: device | Action: device.status
+[2026-11-17T18:36:41.149Z] [INFO] [Request req_1794940601147_elv2xow] DeviceType: device | Action: device.status
+[2026-11-17T18:36:41.151Z] [INFO] [Request req_1794940601150_100gvkv] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:36:41.289Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:36:41.290Z] [INFO] [Request req_1794940601150_100gvkv] Matching against 2 candidate credentials
+[2026-11-17T18:36:42.294Z] [INFO] [Request req_1794940602293_cyqnwlk] DeviceType: device | Action: device.status
+[2026-11-17T18:36:42.299Z] [INFO] [Request req_1794940602298_hv3dagw] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:36:42.384Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:36:42.385Z] [INFO] [Request req_1794940602298_hv3dagw] Matching against 2 candidate credentials
+[2026-11-17T18:36:43.392Z] [INFO] [Request req_1794940603391_uke5qdf] DeviceType: device | Action: device.status
+[2026-11-17T18:36:43.394Z] [INFO] [Request req_1794940603393_ago2n8j] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:36:43.523Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:36:43.524Z] [INFO] [Request req_1794940603393_ago2n8j] Matching against 2 candidate credentials
+[2026-11-17T18:36:44.528Z] [INFO] [Request req_1794940604526_nt14fi9] DeviceType: device | Action: device.status
+[2026-11-17T18:36:44.530Z] [INFO] [Request req_1794940604529_5a3o58h] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:36:44.613Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:36:44.614Z] [INFO] [Request req_1794940604529_5a3o58h] Matching against 2 candidate credentials
+[2026-11-17T18:36:45.306Z] [INFO] [Request req_1794940605305_bssi16x] DeviceType: device | Action: device.status
+[2026-11-17T18:36:45.618Z] [INFO] [Request req_1794940605617_is63m8l] DeviceType: device | Action: device.status
+[2026-11-17T18:36:45.620Z] [INFO] [Request req_1794940605619_pjl4kuo] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:36:45.672Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:36:45.672Z] [INFO] [Request req_1794940605619_pjl4kuo] Matching against 2 candidate credentials
+[2026-11-17T18:36:46.676Z] [INFO] [Request req_1794940606674_cayok12] DeviceType: device | Action: device.status
+[2026-11-17T18:36:46.678Z] [INFO] [Request req_1794940606677_q9x4z8e] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:36:46.732Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:36:46.732Z] [INFO] [Request req_1794940606677_q9x4z8e] Matching against 2 candidate credentials
+[2026-11-17T18:36:47.736Z] [INFO] [Request req_1794940607735_l0dre80] DeviceType: device | Action: device.status
+[2026-11-17T18:36:47.738Z] [INFO] [Request req_1794940607738_crs4b80] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:36:47.798Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:36:47.798Z] [INFO] [Request req_1794940607738_crs4b80] Matching against 2 candidate credentials
+[2026-11-17T18:36:48.801Z] [INFO] [Request req_1794940608800_ma4yt8p] DeviceType: device | Action: device.status
+[2026-11-17T18:36:48.803Z] [INFO] [Request req_1794940608802_6paknsw] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:36:48.856Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:36:48.856Z] [INFO] [Request req_1794940608802_6paknsw] Matching against 2 candidate credentials
+[2026-11-17T18:36:49.859Z] [INFO] [Request req_1794940609859_64iii1d] DeviceType: device | Action: device.status
+[2026-11-17T18:36:49.862Z] [INFO] [Request req_1794940609862_tw9x0dk] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:36:49.912Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:36:49.912Z] [INFO] [Request req_1794940609862_tw9x0dk] Matching against 2 candidate credentials
+[2026-11-17T18:36:50.305Z] [INFO] [Request req_1794940610305_91pkq8r] DeviceType: device | Action: device.status
+[2026-11-17T18:36:50.915Z] [INFO] [Request req_1794940610914_hfkj6zj] DeviceType: device | Action: device.status
+[2026-11-17T18:36:50.917Z] [INFO] [Request req_1794940610916_4bimq3z] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:36:50.972Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:36:50.973Z] [INFO] [Request req_1794940610916_4bimq3z] Matching against 2 candidate credentials
+[2026-11-17T18:36:51.976Z] [INFO] [Request req_1794940611975_cohbyhn] DeviceType: device | Action: device.status
+[2026-11-17T18:36:51.978Z] [INFO] [Request req_1794940611977_7zuno8z] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:36:52.029Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:36:52.034Z] [INFO] [Request req_1794940611977_7zuno8z] Matching against 2 candidate credentials
+[2026-11-17T18:36:53.040Z] [INFO] [Request req_1794940613039_c5rtse8] DeviceType: device | Action: device.status
+[2026-11-17T18:36:53.042Z] [INFO] [Request req_1794940613041_o7vbhpn] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:36:53.098Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:36:53.099Z] [INFO] [Request req_1794940613041_o7vbhpn] Matching against 2 candidate credentials
+[2026-11-17T18:36:54.104Z] [INFO] [Request req_1794940614103_q9b4u83] DeviceType: device | Action: device.status
+[2026-11-17T18:36:54.106Z] [INFO] [Request req_1794940614105_bcd58l2] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:36:54.157Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:36:54.158Z] [INFO] [Request req_1794940614105_bcd58l2] Matching against 2 candidate credentials
+[2026-11-17T18:36:55.164Z] [INFO] [Request req_1794940615162_utxgrw2] DeviceType: device | Action: device.status
+[2026-11-17T18:36:55.166Z] [INFO] [Request req_1794940615165_8xvi841] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:36:55.219Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:36:55.220Z] [INFO] [Request req_1794940615165_8xvi841] Matching against 2 candidate credentials
+[2026-11-17T18:36:55.306Z] [INFO] [Request req_1794940615306_lfysy31] DeviceType: device | Action: device.status
+[2026-11-17T18:36:56.223Z] [INFO] [Request req_1794940616222_i4d9fw4] DeviceType: device | Action: device.status
+[2026-11-17T18:36:56.225Z] [INFO] [Request req_1794940616224_70i1ws2] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:36:56.279Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:36:56.279Z] [INFO] [Request req_1794940616224_70i1ws2] Matching against 2 candidate credentials
+[2026-11-17T18:36:57.284Z] [INFO] [Request req_1794940617282_z0qixw7] DeviceType: device | Action: device.status
+[2026-11-17T18:36:57.286Z] [INFO] [Request req_1794940617285_mti65n3] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:36:57.352Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:36:57.353Z] [INFO] [Request req_1794940617285_mti65n3] Matching against 2 candidate credentials
+[2026-11-17T18:36:58.357Z] [INFO] [Request req_1794940618356_7wffm0z] DeviceType: device | Action: device.status
+[2026-11-17T18:36:58.359Z] [INFO] [Request req_1794940618359_93p6odf] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:36:58.427Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:36:58.427Z] [INFO] [Request req_1794940618359_93p6odf] Matching against 2 candidate credentials
+[2026-11-17T18:36:59.431Z] [INFO] [Request req_1794940619430_9olfemz] DeviceType: device | Action: device.status
+[2026-11-17T18:36:59.433Z] [INFO] [Request req_1794940619432_cwdv7uk] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:36:59.485Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:36:59.486Z] [INFO] [Request req_1794940619432_cwdv7uk] Matching against 2 candidate credentials
+[2026-11-17T18:37:00.306Z] [INFO] [Request req_1794940620305_bfzoyyf] DeviceType: device | Action: device.status
+[2026-11-17T18:37:00.488Z] [INFO] [Request req_1794940620488_9qs33kv] DeviceType: device | Action: device.status
+[2026-11-17T18:37:00.490Z] [INFO] [Request req_1794940620490_pedxuqd] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:37:00.829Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:37:00.830Z] [INFO] [Request req_1794940620490_pedxuqd] Matching against 2 candidate credentials
+[2026-11-17T18:37:01.833Z] [INFO] [Request req_1794940621832_7e4e6hp] DeviceType: device | Action: device.status
+[2026-11-17T18:37:01.836Z] [INFO] [Request req_1794940621835_2nh0hnw] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:37:01.925Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:37:01.926Z] [INFO] [Request req_1794940621835_2nh0hnw] Matching against 2 candidate credentials
+[2026-11-17T18:37:03.776Z] [INFO] [Request req_1794940623774_ppok61g] DeviceType: device | Action: device.status
+[2026-11-17T18:37:03.778Z] [INFO] [Request req_1794940623777_g1l2shr] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:37:03.833Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:37:03.833Z] [INFO] [Request req_1794940623777_g1l2shr] Matching against 2 candidate credentials
+[2026-11-17T18:37:05.776Z] [INFO] [Request req_1794940625774_c9tb5pl] DeviceType: device | Action: device.status
+[2026-11-17T18:37:05.777Z] [INFO] [Request req_1794940625774_k7fhpch] DeviceType: device | Action: device.status
+[2026-11-17T18:37:05.778Z] [INFO] [Request req_1794940625777_d8godwq] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:37:05.831Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:37:05.832Z] [INFO] [Request req_1794940625777_d8godwq] Matching against 2 candidate credentials
+[2026-11-17T18:37:07.775Z] [INFO] [Request req_1794940627774_tw8jrub] DeviceType: device | Action: device.status
+[2026-11-17T18:37:07.776Z] [INFO] [Request req_1794940627776_kspj57h] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:37:07.839Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:37:07.839Z] [INFO] [Request req_1794940627776_kspj57h] Matching against 2 candidate credentials
+[2026-11-17T18:37:08.860Z] [INFO] [Request req_1794940628857_psrv0d0] DeviceType: device | Action: device.status
+[2026-11-17T18:37:08.862Z] [INFO] [Request req_1794940628861_gp4h3lf] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:37:08.919Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:37:08.919Z] [INFO] [Request req_1794940628861_gp4h3lf] Matching against 2 candidate credentials
+[2026-11-17T18:37:09.921Z] [INFO] [Request req_1794940629921_py3rapg] DeviceType: device | Action: device.status
+[2026-11-17T18:37:09.923Z] [INFO] [Request req_1794940629923_lsk4zsr] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:37:10.090Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:37:10.091Z] [INFO] [Request req_1794940629923_lsk4zsr] Matching against 2 candidate credentials
+[2026-11-17T18:37:10.307Z] [INFO] [Request req_1794940630306_c7dh06j] DeviceType: device | Action: device.status
+[2026-11-17T18:37:10.577Z] [INFO] Client disconnected
+[2026-11-17T18:37:11.177Z] [INFO] Client connected from: 127.0.0.1
+[2026-11-17T18:37:11.199Z] [INFO] [Request req_1794940631198_vayg4lj] DeviceType: device | Action: device.status
+[2026-11-17T18:37:11.199Z] [INFO] [Request req_1794940631198_v1maeta] DeviceType: device | Action: device.status
+[2026-11-17T18:37:11.211Z] [INFO] [Request req_1794940631210_lkmtkyd] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:37:11.313Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:37:11.314Z] [INFO] [Request req_1794940631210_lkmtkyd] Matching against 2 candidate credentials
+[2026-11-17T18:37:12.316Z] [INFO] [Request req_1794940632316_il2t9ha] DeviceType: device | Action: device.status
+[2026-11-17T18:37:12.318Z] [INFO] [Request req_1794940632317_6hnha3v] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:37:12.409Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:37:12.409Z] [INFO] [Request req_1794940632317_6hnha3v] Matching against 2 candidate credentials
+[2026-11-17T18:37:13.411Z] [INFO] [Request req_1794940633411_fev75vs] DeviceType: device | Action: device.status
+[2026-11-17T18:37:13.413Z] [INFO] [Request req_1794940633413_z4f822x] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:37:13.466Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:37:13.467Z] [INFO] [Request req_1794940633413_z4f822x] Matching against 2 candidate credentials
+[2026-11-17T18:37:14.470Z] [INFO] [Request req_1794940634469_2cv7lvs] DeviceType: device | Action: device.status
+[2026-11-17T18:37:14.471Z] [INFO] [Request req_1794940634471_5wbb9ah] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:37:14.553Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:37:14.554Z] [INFO] [Request req_1794940634471_5wbb9ah] Matching against 2 candidate credentials
+[2026-11-17T18:37:15.558Z] [INFO] [Request req_1794940635557_u62hq8j] DeviceType: device | Action: device.status
+[2026-11-17T18:37:15.559Z] [INFO] [Request req_1794940635558_zei37ul] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:37:15.622Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:37:15.622Z] [INFO] [Request req_1794940635558_zei37ul] Matching against 2 candidate credentials
+[2026-11-17T18:37:16.200Z] [INFO] [Request req_1794940636199_5t4fraw] DeviceType: device | Action: device.status
+[2026-11-17T18:37:16.625Z] [INFO] [Request req_1794940636624_fv8wcvh] DeviceType: device | Action: device.status
+[2026-11-17T18:37:16.626Z] [INFO] [Request req_1794940636626_ns3ganj] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:37:16.676Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:37:16.677Z] [INFO] [Request req_1794940636626_ns3ganj] Matching against 2 candidate credentials
+[2026-11-17T18:37:17.774Z] [INFO] [Request req_1794940637773_yrlb81k] DeviceType: device | Action: device.status
+[2026-11-17T18:37:17.776Z] [INFO] [Request req_1794940637775_pslyikv] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:37:17.827Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:37:17.827Z] [INFO] [Request req_1794940637775_pslyikv] Matching against 2 candidate credentials
+[2026-11-17T18:37:19.774Z] [INFO] [Request req_1794940639774_iax8e8l] DeviceType: device | Action: device.status
+[2026-11-17T18:37:19.776Z] [INFO] [Request req_1794940639775_zvo8ggn] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:37:19.828Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:37:19.828Z] [INFO] [Request req_1794940639775_zvo8ggn] Matching against 2 candidate credentials
+[2026-11-17T18:37:21.775Z] [INFO] [Request req_1794940641774_bjdepx6] DeviceType: device | Action: device.status
+[2026-11-17T18:37:21.777Z] [INFO] [Request req_1794940641774_8pxs5wb] DeviceType: device | Action: device.status
+[2026-11-17T18:37:21.778Z] [INFO] [Request req_1794940641777_mouhn34] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:37:21.852Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:37:21.853Z] [INFO] [Request req_1794940641777_mouhn34] Matching against 2 candidate credentials
+[2026-11-17T18:37:23.774Z] [INFO] [Request req_1794940643773_rx4lb9h] DeviceType: device | Action: device.status
+[2026-11-17T18:37:23.775Z] [INFO] [Request req_1794940643775_xmbou4u] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:37:23.900Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:37:23.901Z] [INFO] [Request req_1794940643775_xmbou4u] Matching against 2 candidate credentials
+[2026-11-17T18:37:25.774Z] [INFO] [Request req_1794940645774_ue86scw] DeviceType: device | Action: device.status
+[2026-11-17T18:37:25.776Z] [INFO] [Request req_1794940645775_sze809q] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:37:25.827Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:37:25.828Z] [INFO] [Request req_1794940645775_sze809q] Matching against 2 candidate credentials
+[2026-11-17T18:37:26.775Z] [INFO] [Request req_1794940646774_bnb8rqm] DeviceType: device | Action: device.status
+[2026-11-17T18:37:27.775Z] [INFO] [Request req_1794940647774_g3vw3zn] DeviceType: device | Action: device.status
+[2026-11-17T18:37:27.776Z] [INFO] [Request req_1794940647776_vcu9y0h] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:37:27.827Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:37:27.828Z] [INFO] [Request req_1794940647776_vcu9y0h] Matching against 2 candidate credentials
+[2026-11-17T18:37:29.776Z] [INFO] [Request req_1794940649775_sqv2aw6] DeviceType: device | Action: device.status
+[2026-11-17T18:37:29.777Z] [INFO] [Request req_1794940649777_a3pskdh] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:37:29.834Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:37:29.835Z] [INFO] [Request req_1794940649777_a3pskdh] Matching against 2 candidate credentials
+[2026-11-17T18:37:31.776Z] [INFO] [Request req_1794940651774_1aynp0i] DeviceType: device | Action: device.status
+[2026-11-17T18:37:31.777Z] [INFO] [Request req_1794940651775_b6wt9kw] DeviceType: device | Action: device.status
+[2026-11-17T18:37:31.778Z] [INFO] [Request req_1794940651777_13ybxlq] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:37:31.841Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:37:31.841Z] [INFO] [Request req_1794940651777_13ybxlq] Matching against 2 candidate credentials
+[2026-11-17T18:37:33.775Z] [INFO] [Request req_1794940653774_28u9ajj] DeviceType: device | Action: device.status
+[2026-11-17T18:37:33.778Z] [INFO] [Request req_1794940653777_8vjqfjw] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:37:33.900Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:37:33.901Z] [INFO] [Request req_1794940653777_8vjqfjw] Matching against 2 candidate credentials
+[2026-11-17T18:37:35.776Z] [INFO] [Request req_1794940655774_28cgip5] DeviceType: device | Action: device.status
+[2026-11-17T18:37:35.778Z] [INFO] [Request req_1794940655777_zvcnqw2] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:37:35.863Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:37:35.863Z] [INFO] [Request req_1794940655777_zvcnqw2] Matching against 2 candidate credentials
+[2026-11-17T18:37:36.775Z] [INFO] [Request req_1794940656774_k4x5lcu] DeviceType: device | Action: device.status
+[2026-11-17T18:37:37.775Z] [INFO] [Request req_1794940657774_pfif9el] DeviceType: device | Action: device.status
+[2026-11-17T18:37:37.776Z] [INFO] [Request req_1794940657775_xvjsht0] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:37:37.825Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:37:37.825Z] [INFO] [Request req_1794940657775_xvjsht0] Matching against 2 candidate credentials
+[2026-11-17T18:37:39.775Z] [INFO] [Request req_1794940659774_323y0bb] DeviceType: device | Action: device.status
+[2026-11-17T18:37:39.777Z] [INFO] [Request req_1794940659776_svuuord] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:37:39.827Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:37:39.828Z] [INFO] [Request req_1794940659776_svuuord] Matching against 2 candidate credentials
+[2026-11-17T18:37:41.775Z] [INFO] [Request req_1794940661774_0wri8cu] DeviceType: device | Action: device.status
+[2026-11-17T18:37:41.777Z] [INFO] [Request req_1794940661774_q0lx304] DeviceType: device | Action: device.status
+[2026-11-17T18:37:41.779Z] [INFO] [Request req_1794940661777_fxrhafy] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:37:41.840Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:37:41.841Z] [INFO] [Request req_1794940661777_fxrhafy] Matching against 2 candidate credentials
+[2026-11-17T18:37:43.776Z] [INFO] [Request req_1794940663774_e30en40] DeviceType: device | Action: device.status
+[2026-11-17T18:37:43.778Z] [INFO] [Request req_1794940663778_nbj07ru] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:37:43.873Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:37:43.873Z] [INFO] [Request req_1794940663778_nbj07ru] Matching against 2 candidate credentials
+[2026-11-17T18:37:45.776Z] [INFO] [Request req_1794940665775_2bn21qv] DeviceType: device | Action: device.status
+[2026-11-17T18:37:45.778Z] [INFO] [Request req_1794940665777_0mjfane] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:37:45.915Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:37:45.915Z] [INFO] [Request req_1794940665777_0mjfane] Matching against 2 candidate credentials
+[2026-11-17T18:37:46.776Z] [INFO] [Request req_1794940666774_08gufjt] DeviceType: device | Action: device.status
+[2026-11-17T18:37:47.775Z] [INFO] [Request req_1794940667774_arj140p] DeviceType: device | Action: device.status
+[2026-11-17T18:37:47.777Z] [INFO] [Request req_1794940667776_k294ttk] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:37:47.829Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:37:47.830Z] [INFO] [Request req_1794940667776_k294ttk] Matching against 2 candidate credentials
+[2026-11-17T18:37:49.776Z] [INFO] [Request req_1794940669775_0b0dhri] DeviceType: device | Action: device.status
+[2026-11-17T18:37:49.779Z] [INFO] [Request req_1794940669778_062t9h4] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:37:49.830Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:37:49.830Z] [INFO] [Request req_1794940669778_062t9h4] Matching against 2 candidate credentials
+[2026-11-17T18:37:51.776Z] [INFO] [Request req_1794940671774_zpze4c7] DeviceType: device | Action: device.status
+[2026-11-17T18:37:51.777Z] [INFO] [Request req_1794940671774_3emee1f] DeviceType: device | Action: device.status
+[2026-11-17T18:37:51.778Z] [INFO] [Request req_1794940671777_1e5c9r9] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:37:51.831Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:37:51.831Z] [INFO] [Request req_1794940671777_1e5c9r9] Matching against 2 candidate credentials
+[2026-11-17T18:37:53.775Z] [INFO] [Request req_1794940673774_6hr8vvh] DeviceType: device | Action: device.status
+[2026-11-17T18:37:53.778Z] [INFO] [Request req_1794940673777_erujn9y] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:37:53.831Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:37:53.831Z] [INFO] [Request req_1794940673777_erujn9y] Matching against 2 candidate credentials
+[2026-11-17T18:37:55.775Z] [INFO] [Request req_1794940675774_7syewnc] DeviceType: device | Action: device.status
+[2026-11-17T18:37:55.776Z] [INFO] [Request req_1794940675775_3868ect] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:37:55.874Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:37:55.875Z] [INFO] [Request req_1794940675775_3868ect] Matching against 2 candidate credentials
+[2026-11-17T18:37:56.775Z] [INFO] [Request req_1794940676774_zjqgcla] DeviceType: device | Action: device.status
+[2026-11-17T18:37:57.776Z] [INFO] [Request req_1794940677775_z9g3z4j] DeviceType: device | Action: device.status
+[2026-11-17T18:37:57.778Z] [INFO] [Request req_1794940677777_d7q6xl2] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:37:57.883Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:37:57.884Z] [INFO] [Request req_1794940677777_d7q6xl2] Matching against 2 candidate credentials
+[2026-11-17T18:37:59.499Z] [INFO] [Request req_1794940679499_p2pvq0y] DeviceType: device | Action: device.status
+[2026-11-17T18:37:59.502Z] [INFO] [Request req_1794940679502_q7g3w31] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:37:59.595Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:37:59.595Z] [INFO] [Request req_1794940679502_q7g3w31] Matching against 2 candidate credentials
+[2026-11-17T18:38:00.599Z] [INFO] [Request req_1794940680598_mmrno00] DeviceType: device | Action: device.status
+[2026-11-17T18:38:00.600Z] [INFO] [Request req_1794940680600_087j3an] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:38:00.650Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:38:00.650Z] [INFO] [Request req_1794940680600_087j3an] Matching against 2 candidate credentials
+[2026-11-17T18:38:01.200Z] [INFO] [Request req_1794940681199_v0l9g96] DeviceType: device | Action: device.status
+[2026-11-17T18:38:01.653Z] [INFO] [Request req_1794940681652_dkyzy81] DeviceType: device | Action: device.status
+[2026-11-17T18:38:01.655Z] [INFO] [Request req_1794940681655_0f3xdu6] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:38:01.710Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:38:01.710Z] [INFO] [Request req_1794940681655_0f3xdu6] Matching against 2 candidate credentials
+[2026-11-17T18:38:02.756Z] [INFO] [Request req_1794940682736_npb7ir5] DeviceType: device | Action: device.status
+[2026-11-17T18:38:02.757Z] [INFO] [Request req_1794940682756_518wyxl] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:38:02.822Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:38:02.823Z] [INFO] [Request req_1794940682756_518wyxl] Matching against 2 candidate credentials
+[2026-11-17T18:38:04.774Z] [INFO] [Request req_1794940684773_fbous22] DeviceType: device | Action: device.status
+[2026-11-17T18:38:04.775Z] [INFO] [Request req_1794940684775_84c3s72] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:38:04.835Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:38:04.835Z] [INFO] [Request req_1794940684775_84c3s72] Matching against 2 candidate credentials
+[2026-11-17T18:38:06.775Z] [INFO] [Request req_1794940686774_htnq6ah] DeviceType: device | Action: device.status
+[2026-11-17T18:38:06.777Z] [INFO] [Request req_1794940686774_xkg2s9m] DeviceType: device | Action: device.status
+[2026-11-17T18:38:06.778Z] [INFO] [Request req_1794940686777_ccp5ue1] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:38:06.936Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:38:06.936Z] [INFO] [Request req_1794940686777_ccp5ue1] Matching against 2 candidate credentials
+[2026-11-17T18:38:08.774Z] [INFO] [Request req_1794940688774_l1wx6ll] DeviceType: device | Action: device.status
+[2026-11-17T18:38:08.775Z] [INFO] [Request req_1794940688775_6m6ocno] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:38:09.034Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:38:09.034Z] [INFO] [Request req_1794940688775_6m6ocno] Matching against 2 candidate credentials
+[2026-11-17T18:38:10.776Z] [INFO] [Request req_1794940690774_55gykq8] DeviceType: device | Action: device.status
+[2026-11-17T18:38:10.778Z] [INFO] [Request req_1794940690777_ripe2re] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:38:10.833Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:38:10.834Z] [INFO] [Request req_1794940690777_ripe2re] Matching against 2 candidate credentials
+[2026-11-17T18:38:11.775Z] [INFO] [Request req_1794940691774_tzy7z72] DeviceType: device | Action: device.status
+[2026-11-17T18:38:12.161Z] [INFO] [Request req_1794940692160_ogm1py4] DeviceType: device | Action: device.status
+[2026-11-17T18:38:12.163Z] [INFO] [Request req_1794940692162_ifz4pis] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:38:12.255Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:38:12.255Z] [INFO] [Request req_1794940692162_ifz4pis] Matching against 2 candidate credentials
+[2026-11-17T18:38:13.258Z] [INFO] [Request req_1794940693257_b7ds4mw] DeviceType: device | Action: device.status
+[2026-11-17T18:38:13.260Z] [INFO] [Request req_1794940693259_vndke0v] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:38:13.314Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:38:13.315Z] [INFO] [Request req_1794940693259_vndke0v] Matching against 2 candidate credentials
+[2026-11-17T18:38:14.318Z] [INFO] [Request req_1794940694317_3hdaqtq] DeviceType: device | Action: device.status
+[2026-11-17T18:38:14.319Z] [INFO] [Request req_1794940694319_ve39wgo] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:38:14.395Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:38:14.395Z] [INFO] [Request req_1794940694319_ve39wgo] Matching against 2 candidate credentials
+[2026-11-17T18:38:15.775Z] [INFO] [Request req_1794940695774_bux4cgi] DeviceType: device | Action: device.status
+[2026-11-17T18:38:15.776Z] [INFO] [Request req_1794940695775_ujo2z3v] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:38:15.851Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:38:15.851Z] [INFO] [Request req_1794940695775_ujo2z3v] Matching against 2 candidate credentials
+[2026-11-17T18:38:16.777Z] [INFO] [Request req_1794940696774_1op19wd] DeviceType: device | Action: device.status
+[2026-11-17T18:38:17.776Z] [INFO] [Request req_1794940697775_kco5emy] DeviceType: device | Action: device.status
+[2026-11-17T18:38:17.777Z] [INFO] [Request req_1794940697776_uqxy6q6] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:38:17.895Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:38:17.896Z] [INFO] [Request req_1794940697776_uqxy6q6] Matching against 2 candidate credentials
+[2026-11-17T18:38:19.774Z] [INFO] [Request req_1794940699773_iga1uv6] DeviceType: device | Action: device.status
+[2026-11-17T18:38:19.775Z] [INFO] [Request req_1794940699775_yv2rbeb] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:38:19.901Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:38:19.901Z] [INFO] [Request req_1794940699775_yv2rbeb] Matching against 2 candidate credentials
+[2026-11-17T18:38:21.775Z] [INFO] [Request req_1794940701774_5a14wyy] DeviceType: device | Action: device.status
+[2026-11-17T18:38:21.775Z] [INFO] [Request req_1794940701774_vo9rsjw] DeviceType: device | Action: device.status
+[2026-11-17T18:38:21.777Z] [INFO] [Request req_1794940701776_049hypy] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:38:21.836Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:38:21.837Z] [INFO] [Request req_1794940701776_049hypy] Matching against 2 candidate credentials
+[2026-11-17T18:38:23.776Z] [INFO] [Request req_1794940703775_zu6rvsk] DeviceType: device | Action: device.status
+[2026-11-17T18:38:23.777Z] [INFO] [Request req_1794940703777_c7e4crt] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:38:23.829Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:38:23.830Z] [INFO] [Request req_1794940703777_c7e4crt] Matching against 2 candidate credentials
+[2026-11-17T18:38:25.774Z] [INFO] [Request req_1794940705774_qhpes65] DeviceType: device | Action: device.status
+[2026-11-17T18:38:25.775Z] [INFO] [Request req_1794940705775_g9mbjgm] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:38:25.825Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:38:25.825Z] [INFO] [Request req_1794940705775_g9mbjgm] Matching against 2 candidate credentials
+[2026-11-17T18:38:26.775Z] [INFO] [Request req_1794940706774_3l6vps7] DeviceType: device | Action: device.status
+[2026-11-17T18:38:27.776Z] [INFO] [Request req_1794940707775_81bp1kr] DeviceType: device | Action: device.status
+[2026-11-17T18:38:27.778Z] [INFO] [Request req_1794940707778_7h4zg9i] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:38:27.908Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:38:27.909Z] [INFO] [Request req_1794940707778_7h4zg9i] Matching against 2 candidate credentials
+[2026-11-17T18:38:29.775Z] [INFO] [Request req_1794940709774_dlea9ad] DeviceType: device | Action: device.status
+[2026-11-17T18:38:29.777Z] [INFO] [Request req_1794940709777_7dd6i4p] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:38:30.006Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:38:30.006Z] [INFO] [Request req_1794940709777_7dd6i4p] Matching against 2 candidate credentials
+[2026-11-17T18:38:31.776Z] [INFO] [Request req_1794940711774_z96g9ki] DeviceType: device | Action: device.status
+[2026-11-17T18:38:31.777Z] [INFO] [Request req_1794940711775_pozm3rw] DeviceType: device | Action: device.status
+[2026-11-17T18:38:31.779Z] [INFO] [Request req_1794940711778_dotuli8] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:38:31.832Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:38:31.832Z] [INFO] [Request req_1794940711778_dotuli8] Matching against 2 candidate credentials
+[2026-11-17T18:38:33.776Z] [INFO] [Request req_1794940713775_t0as3fw] DeviceType: device | Action: device.status
+[2026-11-17T18:38:33.779Z] [INFO] [Request req_1794940713778_r1f10tc] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:38:33.838Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:38:33.839Z] [INFO] [Request req_1794940713778_r1f10tc] Matching against 2 candidate credentials
+[2026-11-17T18:38:35.776Z] [INFO] [Request req_1794940715775_degtkqz] DeviceType: device | Action: device.status
+[2026-11-17T18:38:35.779Z] [INFO] [Request req_1794940715778_d7u030u] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:38:35.834Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:38:35.835Z] [INFO] [Request req_1794940715778_d7u030u] Matching against 2 candidate credentials
+[2026-11-17T18:38:36.777Z] [INFO] [Request req_1794940716774_p6poo9f] DeviceType: device | Action: device.status
+[2026-11-17T18:38:37.776Z] [INFO] [Request req_1794940717775_4596xwy] DeviceType: device | Action: device.status
+[2026-11-17T18:38:37.779Z] [INFO] [Request req_1794940717778_xv75n83] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:38:37.867Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:38:37.868Z] [INFO] [Request req_1794940717778_xv75n83] Matching against 2 candidate credentials
+[2026-11-17T18:38:39.776Z] [INFO] [Request req_1794940719775_m8dbufj] DeviceType: device | Action: device.status
+[2026-11-17T18:38:39.779Z] [INFO] [Request req_1794940719778_7qai8xh] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:38:39.922Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:38:39.922Z] [INFO] [Request req_1794940719778_7qai8xh] Matching against 2 candidate credentials
+[2026-11-17T18:38:41.776Z] [INFO] [Request req_1794940721775_4zg8bxf] DeviceType: device | Action: device.status
+[2026-11-17T18:38:41.777Z] [INFO] [Request req_1794940721775_ma891go] DeviceType: device | Action: device.status
+[2026-11-17T18:38:41.779Z] [INFO] [Request req_1794940721778_m0ma6xj] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:38:41.886Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:38:41.886Z] [INFO] [Request req_1794940721778_m0ma6xj] Matching against 2 candidate credentials
+[2026-11-17T18:38:43.776Z] [INFO] [Request req_1794940723774_zmuwl4j] DeviceType: device | Action: device.status
+[2026-11-17T18:38:43.778Z] [INFO] [Request req_1794940723777_d8v6hah] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:38:43.830Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:38:43.830Z] [INFO] [Request req_1794940723777_d8v6hah] Matching against 2 candidate credentials
+[2026-11-17T18:38:45.776Z] [INFO] [Request req_1794940725775_esflezj] DeviceType: device | Action: device.status
+[2026-11-17T18:38:45.778Z] [INFO] [Request req_1794940725777_p2jtblh] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:38:45.835Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:38:45.835Z] [INFO] [Request req_1794940725777_p2jtblh] Matching against 2 candidate credentials
+[2026-11-17T18:38:46.776Z] [INFO] [Request req_1794940726775_xv4q007] DeviceType: device | Action: device.status
+[2026-11-17T18:38:47.776Z] [INFO] [Request req_1794940727775_xo0oiml] DeviceType: device | Action: device.status
+[2026-11-17T18:38:47.778Z] [INFO] [Request req_1794940727777_asv2p4g] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:38:47.832Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:38:47.833Z] [INFO] [Request req_1794940727777_asv2p4g] Matching against 2 candidate credentials
+[2026-11-17T18:38:49.776Z] [INFO] [Request req_1794940729774_hme7y47] DeviceType: device | Action: device.status
+[2026-11-17T18:38:49.778Z] [INFO] [Request req_1794940729777_qfdx3a4] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:38:49.885Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:38:49.885Z] [INFO] [Request req_1794940729777_qfdx3a4] Matching against 2 candidate credentials
+[2026-11-17T18:38:51.776Z] [INFO] [Request req_1794940731775_jh2wvb4] DeviceType: device | Action: device.status
+[2026-11-17T18:38:51.777Z] [INFO] [Request req_1794940731775_obxbp1p] DeviceType: device | Action: device.status
+[2026-11-17T18:38:51.779Z] [INFO] [Request req_1794940731778_h6oj7id] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:38:51.829Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:38:51.830Z] [INFO] [Request req_1794940731778_h6oj7id] Matching against 2 candidate credentials
+[2026-11-17T18:38:53.775Z] [INFO] [Request req_1794940733774_7n4kl4f] DeviceType: device | Action: device.status
+[2026-11-17T18:38:53.777Z] [INFO] [Request req_1794940733776_1woy915] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:38:53.830Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:38:53.830Z] [INFO] [Request req_1794940733776_1woy915] Matching against 2 candidate credentials
+[2026-11-17T18:38:55.775Z] [INFO] [Request req_1794940735774_pm7rvy7] DeviceType: device | Action: device.status
+[2026-11-17T18:38:55.776Z] [INFO] [Request req_1794940735775_e2ttimu] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:38:55.867Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:38:55.867Z] [INFO] [Request req_1794940735775_e2ttimu] Matching against 2 candidate credentials
+[2026-11-17T18:38:56.775Z] [INFO] [Request req_1794940736774_4l6y4n7] DeviceType: device | Action: device.status
+[2026-11-17T18:38:57.776Z] [INFO] [Request req_1794940737774_ldgvg1w] DeviceType: device | Action: device.status
+[2026-11-17T18:38:57.777Z] [INFO] [Request req_1794940737777_5odlumq] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:38:57.830Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:38:57.830Z] [INFO] [Request req_1794940737777_5odlumq] Matching against 2 candidate credentials
+[2026-11-17T18:38:59.774Z] [INFO] [Request req_1794940739774_1iphwad] DeviceType: device | Action: device.status
+[2026-11-17T18:38:59.775Z] [INFO] [Request req_1794940739775_ew64jbt] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:38:59.882Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:38:59.882Z] [INFO] [Request req_1794940739775_ew64jbt] Matching against 2 candidate credentials
+[2026-11-17T18:39:01.775Z] [INFO] [Request req_1794940741774_reqdzyl] DeviceType: device | Action: device.status
+[2026-11-17T18:39:01.776Z] [INFO] [Request req_1794940741774_chsnbgk] DeviceType: device | Action: device.status
+[2026-11-17T18:39:01.778Z] [INFO] [Request req_1794940741777_56vkkam] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:39:01.864Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:39:01.864Z] [INFO] [Request req_1794940741777_56vkkam] Matching against 2 candidate credentials
+[2026-11-17T18:39:03.774Z] [INFO] [Request req_1794940743774_msm6heb] DeviceType: device | Action: device.status
+[2026-11-17T18:39:03.775Z] [INFO] [Request req_1794940743775_gz1ex7p] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:39:03.903Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:39:03.903Z] [INFO] [Request req_1794940743775_gz1ex7p] Matching against 2 candidate credentials
+[2026-11-17T18:39:05.776Z] [INFO] [Request req_1794940745774_0h3n3ud] DeviceType: device | Action: device.status
+[2026-11-17T18:39:05.778Z] [INFO] [Request req_1794940745777_a9xcjo4] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:39:05.831Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:39:05.831Z] [INFO] [Request req_1794940745777_a9xcjo4] Matching against 2 candidate credentials
+[2026-11-17T18:39:06.775Z] [INFO] [Request req_1794940746775_acbboai] DeviceType: device | Action: device.status
+[2026-11-17T18:39:07.776Z] [INFO] [Request req_1794940747775_jivo1gv] DeviceType: device | Action: device.status
+[2026-11-17T18:39:07.778Z] [INFO] [Request req_1794940747777_izc45vb] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:39:07.834Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:39:07.835Z] [INFO] [Request req_1794940747777_izc45vb] Matching against 2 candidate credentials
+[2026-11-17T18:39:09.775Z] [INFO] [Request req_1794940749774_tbajam9] DeviceType: device | Action: device.status
+[2026-11-17T18:39:09.777Z] [INFO] [Request req_1794940749776_lt1thp6] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:39:09.855Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:39:09.855Z] [INFO] [Request req_1794940749776_lt1thp6] Matching against 2 candidate credentials
+[2026-11-17T18:39:11.775Z] [INFO] [Request req_1794940751774_kn7ssrg] DeviceType: device | Action: device.status
+[2026-11-17T18:39:11.775Z] [INFO] [Request req_1794940751774_rtfkbwf] DeviceType: device | Action: device.status
+[2026-11-17T18:39:11.777Z] [INFO] [Request req_1794940751776_66833v5] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:39:11.905Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:39:11.905Z] [INFO] [Request req_1794940751776_66833v5] Matching against 2 candidate credentials
+[2026-11-17T18:39:13.775Z] [INFO] [Request req_1794940753774_tqcbz9e] DeviceType: device | Action: device.status
+[2026-11-17T18:39:13.778Z] [INFO] [Request req_1794940753777_10io8le] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:39:13.828Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:39:13.828Z] [INFO] [Request req_1794940753777_10io8le] Matching against 2 candidate credentials
+[2026-11-17T18:39:15.775Z] [INFO] [Request req_1794940755774_cjo7q65] DeviceType: device | Action: device.status
+[2026-11-17T18:39:15.776Z] [INFO] [Request req_1794940755776_gzxanv8] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:39:15.832Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:39:15.833Z] [INFO] [Request req_1794940755776_gzxanv8] Matching against 2 candidate credentials
+[2026-11-17T18:39:17.775Z] [INFO] [Request req_1794940757774_jfldwp3] DeviceType: device | Action: device.status
+[2026-11-17T18:39:17.776Z] [INFO] [Request req_1794940757775_2sd0f1q] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:39:17.824Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:39:17.824Z] [INFO] [Request req_1794940757775_2sd0f1q] Matching against 2 candidate credentials
+[2026-11-17T18:39:19.774Z] [INFO] [Request req_1794940759773_y76pdm2] DeviceType: device | Action: device.status
+[2026-11-17T18:39:19.775Z] [INFO] [Request req_1794940759774_5y76sc6] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:39:19.834Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:39:19.834Z] [INFO] [Request req_1794940759774_5y76sc6] Matching against 2 candidate credentials
+[2026-11-17T18:39:21.775Z] [INFO] [Request req_1794940761774_k7434dj] DeviceType: device | Action: device.status
+[2026-11-17T18:39:21.777Z] [INFO] [Request req_1794940761776_rdq3phe] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:39:21.906Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:39:21.906Z] [INFO] [Request req_1794940761776_rdq3phe] Matching against 2 candidate credentials
+[2026-11-17T18:39:23.774Z] [INFO] [Request req_1794940763774_bb9e8ei] DeviceType: device | Action: device.status
+[2026-11-17T18:39:23.776Z] [INFO] [Request req_1794940763775_tqjg7id] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:39:23.871Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:39:23.872Z] [INFO] [Request req_1794940763775_tqjg7id] Matching against 2 candidate credentials
+[2026-11-17T18:39:25.774Z] [INFO] [Request req_1794940765774_fdvh4v0] DeviceType: device | Action: device.status
+[2026-11-17T18:39:25.776Z] [INFO] [Request req_1794940765775_gfyoiue] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:39:25.828Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:39:25.828Z] [INFO] [Request req_1794940765775_gfyoiue] Matching against 2 candidate credentials
+[2026-11-17T18:39:27.774Z] [INFO] [Request req_1794940767774_dsy1zvj] DeviceType: device | Action: device.status
+[2026-11-17T18:39:27.776Z] [INFO] [Request req_1794940767775_upz7taz] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:39:27.826Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:39:27.826Z] [INFO] [Request req_1794940767775_upz7taz] Matching against 2 candidate credentials
+[2026-11-17T18:39:29.775Z] [INFO] [Request req_1794940769774_gkixr0o] DeviceType: device | Action: device.status
+[2026-11-17T18:39:29.777Z] [INFO] [Request req_1794940769776_h7msytr] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:39:29.835Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:39:29.836Z] [INFO] [Request req_1794940769776_h7msytr] Matching against 2 candidate credentials
+[2026-11-17T18:39:31.775Z] [INFO] [Request req_1794940771774_zdcixc0] DeviceType: device | Action: device.status
+[2026-11-17T18:39:31.776Z] [INFO] [Request req_1794940771776_nuxz3pt] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:39:31.872Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:39:31.873Z] [INFO] [Request req_1794940771776_nuxz3pt] Matching against 2 candidate credentials
+[2026-11-17T18:39:33.774Z] [INFO] [Request req_1794940773774_uqufg0x] DeviceType: device | Action: device.status
+[2026-11-17T18:39:33.775Z] [INFO] [Request req_1794940773775_z87tbhu] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:39:33.826Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:39:33.827Z] [INFO] [Request req_1794940773775_z87tbhu] Matching against 2 candidate credentials
+[2026-11-17T18:39:35.774Z] [INFO] [Request req_1794940775773_arkrknr] DeviceType: device | Action: device.status
+[2026-11-17T18:39:35.775Z] [INFO] [Request req_1794940775774_j9f7z30] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:39:35.826Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:39:35.826Z] [INFO] [Request req_1794940775774_j9f7z30] Matching against 2 candidate credentials
+[2026-11-17T18:39:37.774Z] [INFO] [Request req_1794940777773_ididfpq] DeviceType: device | Action: device.status
+[2026-11-17T18:39:37.775Z] [INFO] [Request req_1794940777775_zi2grac] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:39:37.826Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:39:37.827Z] [INFO] [Request req_1794940777775_zi2grac] Matching against 2 candidate credentials
+[2026-11-17T18:39:39.775Z] [INFO] [Request req_1794940779775_1a3soya] DeviceType: device | Action: device.status
+[2026-11-17T18:39:39.776Z] [INFO] [Request req_1794940779776_wdzui7e] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:39:39.826Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:39:39.827Z] [INFO] [Request req_1794940779776_wdzui7e] Matching against 2 candidate credentials
+[2026-11-17T18:39:41.776Z] [INFO] [Request req_1794940781775_d5jdl6s] DeviceType: device | Action: device.status
+[2026-11-17T18:39:41.778Z] [INFO] [Request req_1794940781777_5e2n75o] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:39:41.836Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:39:41.836Z] [INFO] [Request req_1794940781777_5e2n75o] Matching against 2 candidate credentials
+[2026-11-17T18:39:43.776Z] [INFO] [Request req_1794940783774_uenc9nu] DeviceType: device | Action: device.status
+[2026-11-17T18:39:43.778Z] [INFO] [Request req_1794940783777_asdvu82] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:39:43.880Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:39:43.881Z] [INFO] [Request req_1794940783777_asdvu82] Matching against 2 candidate credentials
+[2026-11-17T18:39:45.775Z] [INFO] [Request req_1794940785774_j1t3w6y] DeviceType: device | Action: device.status
+[2026-11-17T18:39:45.776Z] [INFO] [Request req_1794940785775_lpz83ws] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:39:45.888Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:39:45.888Z] [INFO] [Request req_1794940785775_lpz83ws] Matching against 2 candidate credentials
+[2026-11-17T18:39:47.774Z] [INFO] [Request req_1794940787773_ptlahty] DeviceType: device | Action: device.status
+[2026-11-17T18:39:47.775Z] [INFO] [Request req_1794940787775_bzknfnv] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:39:47.832Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:39:47.832Z] [INFO] [Request req_1794940787775_bzknfnv] Matching against 2 candidate credentials
+[2026-11-17T18:39:48.774Z] [INFO] [Request req_1794940788774_ixoajad] DeviceType: device | Action: device.status
+[2026-11-17T18:39:49.775Z] [INFO] [Request req_1794940789773_6ueettb] DeviceType: device | Action: device.status
+[2026-11-17T18:39:49.777Z] [INFO] [Request req_1794940789776_qexo7ef] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:39:49.837Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:39:49.837Z] [INFO] [Request req_1794940789776_qexo7ef] Matching against 2 candidate credentials
+[2026-11-17T18:39:51.775Z] [INFO] [Request req_1794940791774_sula8ma] DeviceType: device | Action: device.status
+[2026-11-17T18:39:51.776Z] [INFO] [Request req_1794940791776_hopaw7d] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:39:51.837Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:39:51.838Z] [INFO] [Request req_1794940791776_hopaw7d] Matching against 2 candidate credentials
+[2026-11-17T18:39:53.775Z] [INFO] [Request req_1794940793775_773z315] DeviceType: device | Action: device.status
+[2026-11-17T18:39:53.776Z] [INFO] [Request req_1794940793776_amwnr87] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:39:53.895Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:39:53.895Z] [INFO] [Request req_1794940793776_amwnr87] Matching against 2 candidate credentials
+[2026-11-17T18:39:55.774Z] [INFO] [Request req_1794940795774_vvigomd] DeviceType: device | Action: device.status
+[2026-11-17T18:39:55.776Z] [INFO] [Request req_1794940795775_c8hlt96] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:39:55.823Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:39:55.824Z] [INFO] [Request req_1794940795775_c8hlt96] Matching against 2 candidate credentials
+[2026-11-17T18:39:57.775Z] [INFO] [Request req_1794940797774_lw8omx3] DeviceType: device | Action: device.status
+[2026-11-17T18:39:57.777Z] [INFO] [Request req_1794940797776_2vkw4vq] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:39:58.043Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:39:58.044Z] [INFO] [Request req_1794940797776_2vkw4vq] Matching against 2 candidate credentials
+[2026-11-17T18:39:59.776Z] [INFO] [Request req_1794940799775_6lajzw9] DeviceType: device | Action: device.status
+[2026-11-17T18:39:59.779Z] [INFO] [Request req_1794940799778_bmt5for] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:40:00.281Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:40:00.282Z] [INFO] [Request req_1794940799778_bmt5for] Matching against 2 candidate credentials
+[2026-11-17T18:40:01.776Z] [INFO] [Request req_1794940801775_wuq5a1y] DeviceType: device | Action: device.status
+[2026-11-17T18:40:01.778Z] [INFO] [Request req_1794940801777_cbdc1hw] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:40:01.900Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:40:01.901Z] [INFO] [Request req_1794940801777_cbdc1hw] Matching against 2 candidate credentials
+[2026-11-17T18:40:03.774Z] [INFO] [Request req_1794940803773_7b1rlba] DeviceType: device | Action: device.status
+[2026-11-17T18:40:03.775Z] [INFO] [Request req_1794940803775_loi2g3l] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:40:04.112Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:40:04.113Z] [INFO] [Request req_1794940803775_loi2g3l] Matching against 2 candidate credentials
+[2026-11-17T18:40:05.775Z] [INFO] [Request req_1794940805773_srx5buv] DeviceType: device | Action: device.status
+[2026-11-17T18:40:05.777Z] [INFO] [Request req_1794940805776_9z599gz] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:40:05.906Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:40:05.906Z] [INFO] [Request req_1794940805776_9z599gz] Matching against 2 candidate credentials
+[2026-11-17T18:40:07.775Z] [INFO] [Request req_1794940807774_xo0kard] DeviceType: device | Action: device.status
+[2026-11-17T18:40:07.777Z] [INFO] [Request req_1794940807776_c65bg05] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:40:07.874Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:40:07.874Z] [INFO] [Request req_1794940807776_c65bg05] Matching against 2 candidate credentials
+[2026-11-17T18:40:09.774Z] [INFO] [Request req_1794940809774_2t3sp5y] DeviceType: device | Action: device.status
+[2026-11-17T18:40:09.776Z] [INFO] [Request req_1794940809775_pwst5er] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:40:09.968Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:40:09.968Z] [INFO] [Request req_1794940809775_pwst5er] Matching against 2 candidate credentials
+[2026-11-17T18:40:11.777Z] [INFO] [Request req_1794940811775_36gv8pt] DeviceType: device | Action: device.status
+[2026-11-17T18:40:11.778Z] [INFO] [Request req_1794940811778_4703crb] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:40:11.830Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:40:11.830Z] [INFO] [Request req_1794940811778_4703crb] Matching against 2 candidate credentials
+[2026-11-17T18:40:13.775Z] [INFO] [Request req_1794940813775_dsmk49l] DeviceType: device | Action: device.status
+[2026-11-17T18:40:13.776Z] [INFO] [Request req_1794940813776_mts8yql] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:40:14.170Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:40:14.171Z] [INFO] [Request req_1794940813776_mts8yql] Matching against 2 candidate credentials
+[2026-11-17T18:40:15.775Z] [INFO] [Request req_1794940815775_c6fy8l0] DeviceType: device | Action: device.status
+[2026-11-17T18:40:15.777Z] [INFO] [Request req_1794940815776_ee905wr] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:40:15.920Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:40:15.920Z] [INFO] [Request req_1794940815776_ee905wr] Matching against 2 candidate credentials
+[2026-11-17T18:40:17.776Z] [INFO] [Request req_1794940817775_bwxawcb] DeviceType: device | Action: device.status
+[2026-11-17T18:40:17.779Z] [INFO] [Request req_1794940817778_k9jg5nh] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:40:17.831Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:40:17.831Z] [INFO] [Request req_1794940817778_k9jg5nh] Matching against 2 candidate credentials
+[2026-11-17T18:40:19.775Z] [INFO] [Request req_1794940819774_z0mku13] DeviceType: device | Action: device.status
+[2026-11-17T18:40:19.777Z] [INFO] [Request req_1794940819776_hv9l2rm] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:40:19.838Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:40:19.838Z] [INFO] [Request req_1794940819776_hv9l2rm] Matching against 2 candidate credentials
+[2026-11-17T18:40:21.776Z] [INFO] [Request req_1794940821775_tcjlkal] DeviceType: device | Action: device.status
+[2026-11-17T18:40:21.777Z] [INFO] [Request req_1794940821777_og3wx9j] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:40:21.839Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:40:21.839Z] [INFO] [Request req_1794940821777_og3wx9j] Matching against 2 candidate credentials
+[2026-11-17T18:40:23.774Z] [INFO] [Request req_1794940823773_flssejx] DeviceType: device | Action: device.status
+[2026-11-17T18:40:23.775Z] [INFO] [Request req_1794940823774_epy00bd] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:40:23.824Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:40:23.824Z] [INFO] [Request req_1794940823774_epy00bd] Matching against 2 candidate credentials
+[2026-11-17T18:40:25.775Z] [INFO] [Request req_1794940825775_0oy9tzo] DeviceType: device | Action: device.status
+[2026-11-17T18:40:25.776Z] [INFO] [Request req_1794940825776_pjftjzr] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:40:25.876Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:40:25.877Z] [INFO] [Request req_1794940825776_pjftjzr] Matching against 2 candidate credentials
+[2026-11-17T18:40:27.776Z] [INFO] [Request req_1794940827774_im291jm] DeviceType: device | Action: device.status
+[2026-11-17T18:40:27.778Z] [INFO] [Request req_1794940827777_vud9rkp] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:40:27.927Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:40:27.928Z] [INFO] [Request req_1794940827777_vud9rkp] Matching against 2 candidate credentials
+[2026-11-17T18:40:29.775Z] [INFO] [Request req_1794940829774_e9anvge] DeviceType: device | Action: device.status
+[2026-11-17T18:40:29.777Z] [INFO] [Request req_1794940829776_t6h29v0] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:40:29.895Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:40:29.895Z] [INFO] [Request req_1794940829776_t6h29v0] Matching against 2 candidate credentials
+[2026-11-17T18:40:31.776Z] [INFO] [Request req_1794940831774_aktgagq] DeviceType: device | Action: device.status
+[2026-11-17T18:40:31.778Z] [INFO] [Request req_1794940831777_bd3626v] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:40:31.832Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:40:31.833Z] [INFO] [Request req_1794940831777_bd3626v] Matching against 2 candidate credentials
+[2026-11-17T18:40:33.775Z] [INFO] [Request req_1794940833775_7cu8tce] DeviceType: device | Action: device.status
+[2026-11-17T18:40:33.776Z] [INFO] [Request req_1794940833776_b2ed1c6] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:40:33.825Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:40:33.825Z] [INFO] [Request req_1794940833776_b2ed1c6] Matching against 2 candidate credentials
+[2026-11-17T18:40:35.774Z] [INFO] [Request req_1794940835773_ix04sf0] DeviceType: device | Action: device.status
+[2026-11-17T18:40:35.775Z] [INFO] [Request req_1794940835774_nwz4sj9] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:40:35.838Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:40:35.838Z] [INFO] [Request req_1794940835774_nwz4sj9] Matching against 2 candidate credentials
+[2026-11-17T18:40:37.776Z] [INFO] [Request req_1794940837775_uax4a5a] DeviceType: device | Action: device.status
+[2026-11-17T18:40:37.778Z] [INFO] [Request req_1794940837777_kq8kboj] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:40:37.891Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:40:37.892Z] [INFO] [Request req_1794940837777_kq8kboj] Matching against 2 candidate credentials
+[2026-11-17T18:40:39.776Z] [INFO] [Request req_1794940839775_gvrl9gh] DeviceType: device | Action: device.status
+[2026-11-17T18:40:39.778Z] [INFO] [Request req_1794940839777_i7j4iwl] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:40:39.829Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:40:39.830Z] [INFO] [Request req_1794940839777_i7j4iwl] Matching against 2 candidate credentials
+[2026-11-17T18:40:41.775Z] [INFO] [Request req_1794940841775_s2g8rfq] DeviceType: device | Action: device.status
+[2026-11-17T18:40:41.776Z] [INFO] [Request req_1794940841776_ophbi2i] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:40:41.828Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:40:41.829Z] [INFO] [Request req_1794940841776_ophbi2i] Matching against 2 candidate credentials
+[2026-11-17T18:40:43.775Z] [INFO] [Request req_1794940843774_qw0a21e] DeviceType: device | Action: device.status
+[2026-11-17T18:40:43.776Z] [INFO] [Request req_1794940843776_g6yhq2f] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:40:43.833Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:40:43.833Z] [INFO] [Request req_1794940843776_g6yhq2f] Matching against 2 candidate credentials
+[2026-11-17T18:40:45.774Z] [INFO] [Request req_1794940845774_ckx6wlx] DeviceType: device | Action: device.status
+[2026-11-17T18:40:45.776Z] [INFO] [Request req_1794940845775_w8u0rxn] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:40:45.824Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:40:45.825Z] [INFO] [Request req_1794940845775_w8u0rxn] Matching against 2 candidate credentials
+[2026-11-17T18:40:47.775Z] [INFO] [Request req_1794940847774_v8po55t] DeviceType: device | Action: device.status
+[2026-11-17T18:40:47.776Z] [INFO] [Request req_1794940847775_78o3hrm] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:40:47.889Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:40:47.889Z] [INFO] [Request req_1794940847775_78o3hrm] Matching against 2 candidate credentials
+[2026-11-17T18:40:48.775Z] [INFO] [Request req_1794940848774_v1rmgku] DeviceType: device | Action: device.status
+[2026-11-17T18:40:49.775Z] [INFO] [Request req_1794940849774_v3ppa44] DeviceType: device | Action: device.status
+[2026-11-17T18:40:49.777Z] [INFO] [Request req_1794940849776_tg2wzok] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:40:49.947Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:40:49.948Z] [INFO] [Request req_1794940849776_tg2wzok] Matching against 2 candidate credentials
+[2026-11-17T18:40:51.774Z] [INFO] [Request req_1794940851774_rqgkjfw] DeviceType: device | Action: device.status
+[2026-11-17T18:40:51.775Z] [INFO] [Request req_1794940851775_a39zuxs] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:40:51.825Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:40:51.826Z] [INFO] [Request req_1794940851775_a39zuxs] Matching against 2 candidate credentials
+[2026-11-17T18:40:53.775Z] [INFO] [Request req_1794940853774_p2nshk8] DeviceType: device | Action: device.status
+[2026-11-17T18:40:53.776Z] [INFO] [Request req_1794940853776_n9x3v6q] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:40:53.848Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:40:53.849Z] [INFO] [Request req_1794940853776_n9x3v6q] Matching against 2 candidate credentials
+[2026-11-17T18:40:55.774Z] [INFO] [Request req_1794940855773_645oxio] DeviceType: device | Action: device.status
+[2026-11-17T18:40:55.775Z] [INFO] [Request req_1794940855775_qvc9d6j] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:40:55.828Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:40:55.829Z] [INFO] [Request req_1794940855775_qvc9d6j] Matching against 2 candidate credentials
+[2026-11-17T18:40:57.775Z] [INFO] [Request req_1794940857774_f88b71w] DeviceType: device | Action: device.status
+[2026-11-17T18:40:57.776Z] [INFO] [Request req_1794940857775_mw1exid] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:40:57.859Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:40:57.859Z] [INFO] [Request req_1794940857775_mw1exid] Matching against 2 candidate credentials
+[2026-11-17T18:40:59.535Z] [INFO] [Request req_1794940859534_zsnye9k] DeviceType: device | Action: device.status
+[2026-11-17T18:40:59.536Z] [INFO] [Request req_1794940859535_b96anxf] DeviceType: device | Action: device.status
+[2026-11-17T18:40:59.539Z] [INFO] [Request req_1794940859538_8c7q9kh] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:40:59.596Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:40:59.596Z] [INFO] [Request req_1794940859538_8c7q9kh] Matching against 2 candidate credentials
+[2026-11-17T18:41:00.599Z] [INFO] [Request req_1794940860598_zp5y9c8] DeviceType: device | Action: device.status
+[2026-11-17T18:41:00.601Z] [INFO] [Request req_1794940860601_xdp058z] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:41:00.666Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:41:00.666Z] [INFO] [Request req_1794940860601_xdp058z] Matching against 2 candidate credentials
+[2026-11-17T18:41:01.199Z] [INFO] [Request req_1794940861199_jfeydsu] DeviceType: device | Action: device.status
+[2026-11-17T18:41:01.678Z] [INFO] [Request req_1794940861667_pcg00gs] DeviceType: device | Action: device.status
+[2026-11-17T18:41:01.684Z] [INFO] [Request req_1794940861681_b2wb3hk] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:41:01.742Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:41:01.742Z] [INFO] [Request req_1794940861681_b2wb3hk] Matching against 2 candidate credentials
+[2026-11-17T18:41:02.746Z] [INFO] [Request req_1794940862745_wnu0aga] DeviceType: device | Action: device.status
+[2026-11-17T18:41:02.748Z] [INFO] [Request req_1794940862747_mzu8t07] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:41:02.798Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:41:02.798Z] [INFO] [Request req_1794940862747_mzu8t07] Matching against 2 candidate credentials
+[2026-11-17T18:41:03.801Z] [INFO] [Request req_1794940863800_fpgb84k] DeviceType: device | Action: device.status
+[2026-11-17T18:41:03.802Z] [INFO] [Request req_1794940863802_eoq4vo0] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:41:04.106Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:41:04.107Z] [INFO] [Request req_1794940863802_eoq4vo0] Matching against 2 candidate credentials
+[2026-11-17T18:41:05.111Z] [INFO] [Request req_1794940865109_jc73qvv] DeviceType: device | Action: device.status
+[2026-11-17T18:41:05.113Z] [INFO] [Request req_1794940865112_1yivw35] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:41:05.199Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:41:05.199Z] [INFO] [Request req_1794940865112_1yivw35] Matching against 2 candidate credentials
+[2026-11-17T18:41:06.260Z] [INFO] [Bridge] Received SIGINT — shutting down
+[2026-11-17T18:41:06.262Z] [INFO] [Bridge] Received SIGINT — shutting down
+[2026-11-17T18:41:06.775Z] [INFO] [Request req_1794940866774_zrdvswd] DeviceType: device | Action: device.status
+[2026-11-17T18:41:06.776Z] [INFO] [Request req_1794940866774_xbdpn0c] DeviceType: device | Action: device.status
+[2026-11-17T18:41:06.778Z] [INFO] [Request req_1794940866777_yt7a5du] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:41:06.909Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:41:06.909Z] [INFO] [Request req_1794940866777_yt7a5du] Matching against 2 candidate credentials
+[2026-11-17T18:41:08.255Z] [INFO] [Bridge] Received SIGINT — shutting down
+[2026-11-17T18:41:08.256Z] [INFO] [Bridge] Received SIGINT — shutting down
+[2026-11-17T18:41:08.506Z] [INFO] [Bridge] Received SIGINT — shutting down
+[2026-11-17T18:41:08.507Z] [INFO] [Bridge] Received SIGINT — shutting down
+[2026-11-17T18:41:08.711Z] [INFO] [Bridge] Received SIGINT — shutting down
+[2026-11-17T18:41:08.711Z] [INFO] [Bridge] Received SIGINT — shutting down
+[2026-11-17T18:41:08.801Z] [INFO] [Request req_1794940868773_di88k9l] DeviceType: device | Action: device.status
+[2026-11-17T18:41:08.802Z] [INFO] [Request req_1794940868802_m84qplv] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:41:08.869Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:41:08.870Z] [INFO] [Request req_1794940868802_m84qplv] Matching against 2 candidate credentials
+[2026-11-17T18:41:09.179Z] [INFO] [Bridge] Received SIGINT — shutting down
+[2026-11-17T18:41:09.180Z] [INFO] [Bridge] Received SIGINT — shutting down
+[2026-11-17T18:41:09.326Z] [INFO] [Bridge] Received SIGINT — shutting down
+[2026-11-17T18:41:09.328Z] [ERROR] (node:99095) MaxListenersExceededWarning: Possible EventEmitter memory leak detected. 11 close listeners added to [WebSocketServer]. MaxListeners is 10. Use emitter.setMaxListeners() to increase limit
+(Use `node --trace-warnings ...` to show where the warning was created)
+[2026-11-17T18:41:09.328Z] [INFO] [Bridge] Received SIGINT — shutting down
+[2026-11-17T18:41:09.924Z] [INFO] [Bridge] Received SIGINT — shutting down
+[2026-11-17T18:41:09.925Z] [INFO] [Bridge] Received SIGINT — shutting down
+[2026-11-17T18:41:10.776Z] [INFO] [Request req_1794940870775_clk0hyu] DeviceType: device | Action: device.status
+[2026-11-17T18:41:10.779Z] [INFO] [Request req_1794940870778_sfvd5eh] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:41:10.966Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:41:10.967Z] [INFO] [Request req_1794940870778_sfvd5eh] Matching against 2 candidate credentials
+[2026-11-17T18:41:11.776Z] [INFO] [Request req_1794940871775_jz3waap] DeviceType: device | Action: device.status
+[2026-11-17T18:41:11.964Z] [INFO] [Bridge] Received SIGINT — shutting down
+[2026-11-17T18:41:11.964Z] [INFO] [Bridge] Received SIGINT — shutting down
+[2026-11-17T18:41:12.398Z] [INFO] [Bridge] Received SIGINT — shutting down
+[2026-11-17T18:41:12.399Z] [INFO] [Bridge] Received SIGINT — shutting down
+[2026-11-17T18:41:12.618Z] [INFO] [Bridge] Received SIGINT — shutting down
+[2026-11-17T18:41:12.618Z] [INFO] [Bridge] Received SIGINT — shutting down
+[2026-11-17T18:41:12.776Z] [INFO] [Request req_1794940872775_deur263] DeviceType: device | Action: device.status
+[2026-11-17T18:41:12.778Z] [INFO] [Request req_1794940872777_38vspks] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:41:12.812Z] [INFO] [Bridge] Received SIGINT — shutting down
+[2026-11-17T18:41:12.813Z] [INFO] [Bridge] Received SIGINT — shutting down
+[2026-11-17T18:41:12.937Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:41:12.938Z] [INFO] [Request req_1794940872777_38vspks] Matching against 2 candidate credentials
+[2026-11-17T18:41:12.978Z] [INFO] [Bridge] Received SIGINT — shutting down
+[2026-11-17T18:41:12.979Z] [INFO] [Bridge] Received SIGINT — shutting down
+[2026-11-17T18:41:13.220Z] [INFO] [Bridge] Received SIGINT — shutting down
+[2026-11-17T18:41:13.221Z] [INFO] [Bridge] Received SIGINT — shutting down
+[2026-11-17T18:41:13.399Z] [INFO] [Bridge] Received SIGINT — shutting down
+[2026-11-17T18:41:13.400Z] [INFO] [Bridge] Received SIGINT — shutting down
+[2026-11-17T18:41:13.586Z] [INFO] [Bridge] Received SIGINT — shutting down
+[2026-11-17T18:41:13.587Z] [INFO] [Bridge] Received SIGINT — shutting down
+[2026-11-17T18:41:13.821Z] [INFO] [Bridge] Received SIGINT — shutting down
+[2026-11-17T18:41:13.822Z] [INFO] [Bridge] Received SIGINT — shutting down
+[2026-11-17T18:41:14.105Z] [INFO] [Bridge] Received SIGINT — shutting down
+[2026-11-17T18:41:14.105Z] [INFO] [Bridge] Received SIGINT — shutting down
+[2026-11-17T18:41:14.381Z] [INFO] [Bridge] Received SIGINT — shutting down
+[2026-11-17T18:41:14.382Z] [INFO] [Bridge] Received SIGINT — shutting down
+[2026-11-17T18:41:14.600Z] [INFO] [Bridge] Received SIGINT — shutting down
+[2026-11-17T18:41:14.601Z] [INFO] [Bridge] Received SIGINT — shutting down
+[2026-11-17T18:41:14.776Z] [INFO] [Request req_1794940874775_akh62mc] DeviceType: device | Action: device.status
+[2026-11-17T18:41:14.778Z] [INFO] [Request req_1794940874778_dckx429] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:41:14.793Z] [INFO] [Bridge] Received SIGINT — shutting down
+[2026-11-17T18:41:14.793Z] [INFO] [Bridge] Received SIGINT — shutting down
+[2026-11-17T18:41:14.831Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:41:14.831Z] [INFO] [Request req_1794940874778_dckx429] Matching against 2 candidate credentials
+[2026-11-17T18:41:14.952Z] [INFO] [Bridge] Received SIGINT — shutting down
+[2026-11-17T18:41:14.953Z] [INFO] [Bridge] Received SIGINT — shutting down
+[2026-11-17T18:41:15.172Z] [INFO] [Bridge] Received SIGINT — shutting down
+[2026-11-17T18:41:15.173Z] [INFO] [Bridge] Received SIGINT — shutting down
+[2026-11-17T18:41:15.556Z] [INFO] [Bridge] Received SIGINT — shutting down
+[2026-11-17T18:41:15.557Z] [INFO] [Bridge] Received SIGINT — shutting down
+[2026-11-17T18:41:16.775Z] [INFO] [Request req_1794940876774_qfhjtit] DeviceType: device | Action: device.status
+[2026-11-17T18:41:16.775Z] [INFO] [Request req_1794940876774_84mtsts] DeviceType: device | Action: device.status
+[2026-11-17T18:41:16.776Z] [INFO] [Request req_1794940876776_h0vk9sa] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:41:17.130Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:41:17.130Z] [INFO] [Request req_1794940876776_h0vk9sa] Matching against 2 candidate credentials
+[2026-11-17T18:41:17.918Z] [INFO] [Bridge] Received SIGINT — shutting down
+[2026-11-17T18:41:17.919Z] [INFO] [Bridge] Received SIGINT — shutting down
+[2026-11-17T18:41:18.275Z] [INFO] [Bridge] Received SIGINT — shutting down
+[2026-11-17T18:41:18.276Z] [INFO] [Bridge] Received SIGINT — shutting down
+[2026-11-17T18:41:18.642Z] [INFO] [Bridge] Received SIGINT — shutting down
+[2026-11-17T18:41:18.642Z] [INFO] [Bridge] Received SIGINT — shutting down
+[2026-11-17T18:41:18.774Z] [INFO] [Request req_1794940878773_00wi3lx] DeviceType: device | Action: device.status
+[2026-11-17T18:41:18.776Z] [INFO] [Request req_1794940878775_gr5jlld] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:41:18.836Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:41:18.837Z] [INFO] [Request req_1794940878775_gr5jlld] Matching against 2 candidate credentials
+[2026-11-17T18:41:19.839Z] [INFO] [Request req_1794940879839_l1679ww] DeviceType: device | Action: device.status
+[2026-11-17T18:41:19.841Z] [INFO] [Request req_1794940879840_d3da4mi] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:41:19.895Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:41:19.895Z] [INFO] [Request req_1794940879840_d3da4mi] Matching against 2 candidate credentials
+[2026-11-17T18:41:20.897Z] [INFO] [Request req_1794940880897_2gir45b] DeviceType: device | Action: device.status
+[2026-11-17T18:41:20.899Z] [INFO] [Request req_1794940880898_9fbi25f] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:41:20.951Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:41:20.951Z] [INFO] [Request req_1794940880898_9fbi25f] Matching against 2 candidate credentials
+[2026-11-17T18:41:21.200Z] [INFO] [Request req_1794940881199_32hr08k] DeviceType: device | Action: device.status
+[2026-11-17T18:41:21.956Z] [INFO] [Request req_1794940881956_et7vrns] DeviceType: device | Action: device.status
+[2026-11-17T18:41:21.957Z] [INFO] [Request req_1794940881957_xf507qs] DeviceType: fingerprint | Action: fingerprint.identify
+[2026-11-17T18:41:22.011Z] [INFO] [Bridge] Fetched 2 candidate(s) from backend
+[2026-11-17T18:41:22.012Z] [INFO] [Request req_1794940881957_xf507qs] Matching against 2 candidate credentials
