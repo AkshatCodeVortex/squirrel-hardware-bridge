@@ -17,8 +17,14 @@
     Output: installer\Uplodd-Hardware-Bridge-Setup-1.0.0.exe
 #>
 
+param([string]$IsccPath)
+
 Set-StrictMode -Version Latest
 $ErrorActionPreference = "Stop"
+
+if ($IsccPath) {
+    $IsccPath = (Resolve-Path -LiteralPath $IsccPath).Path
+}
 
 $VERSION     = "1.0.0"
 $NODE_VERSION = "20.18.0"   # Node.js 20 LTS
@@ -147,13 +153,23 @@ Write-Host "      All required files present [OK]" -ForegroundColor Green
 Write-Host "[7/7] Building installer EXE..." -ForegroundColor Yellow
 
 $issFile = Join-Path $INSTALLER "bridge-setup.iss"
-$innoSetupPaths = @(
-    "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe",
-    "${env:ProgramFiles}\Inno Setup 6\ISCC.exe",
-    "C:\Program Files (x86)\Inno Setup 6\ISCC.exe"
-)
-
-$iscc = $innoSetupPaths | Where-Object { Test-Path $_ } | Select-Object -First 1
+$iscc = $IsccPath
+if (-not $iscc) {
+    $compiler = Get-Command ISCC.exe -CommandType Application -ErrorAction SilentlyContinue |
+        Select-Object -First 1
+    if ($compiler) {
+        $iscc = $compiler.Source
+    }
+}
+if (-not $iscc) {
+    $innoSetupPaths = @(
+        "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe",
+        "${env:ProgramFiles}\Inno Setup 6\ISCC.exe",
+        "${env:LOCALAPPDATA}\Programs\Inno Setup 6\ISCC.exe"
+    )
+    $iscc = $innoSetupPaths | Where-Object { Test-Path -LiteralPath $_ -PathType Leaf } |
+        Select-Object -First 1
+}
 
 if (-not $iscc) {
     Write-Host ""
@@ -161,10 +177,12 @@ if (-not $iscc) {
     Write-Host "   To build the installer:" -ForegroundColor Yellow
     Write-Host "   1. Download Inno Setup 6 from: https://jrsoftware.org/isdl.php" -ForegroundColor Yellow
     Write-Host "   2. Install it, then re-run this script" -ForegroundColor Yellow
+    Write-Host '   For a custom install, pass -IsccPath "C:\path\to\ISCC.exe"' -ForegroundColor Yellow
     Write-Host "   OR open $issFile manually in Inno Setup and click Build" -ForegroundColor Yellow
     Write-Host ""
     Write-Host "   dist/ folder is ready - you can test the bridge now:" -ForegroundColor Cyan
     Write-Host "   $DIST\node\node.exe $DIST\build\index.js" -ForegroundColor Cyan
+    exit 1
 } else {
     New-Item -ItemType Directory -Path $INSTALLER -Force | Out-Null
     Write-Host "      Using Inno Setup: $iscc"

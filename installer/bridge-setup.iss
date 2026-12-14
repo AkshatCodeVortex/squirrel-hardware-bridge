@@ -64,8 +64,8 @@ Name: "english"; MessagesFile: "compiler:Default.isl"
 
 [Messages]
 WelcomeLabel1=Welcome to the {#AppName} Setup Wizard
-WelcomeLabel2=This will install {#AppName} v{#Version} on your computer.%n%nThe bridge connects your Hikvision DS-K1F820-F fingerprint scanner to the Qkarts POS system.%n%nClick Next to continue.
-FinishedLabel=Setup has finished installing {#AppName}.%n%nThe bridge will start automatically when you log in. Connect your DS-K1F820-F scanner and open the Qkarts POS to begin.
+WelcomeLabel2=This will install {#AppName} v{#Version} on your computer.%n%nThe bridge connects your Hikvision DS-K1F820-F fingerprint scanner and USB ESC/POS receipt/KOT printers to the Qkarts POS system.%n%nClick Next to continue.
+FinishedLabel=Setup has finished installing {#AppName}.%n%nThe bridge will start automatically when you log in. Connect your DS-K1F820-F scanner and USB printers, then open Qkarts POS to begin.
 
 [Dirs]
 Name: "{app}";                Flags: uninsalwaysuninstall

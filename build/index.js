@@ -43,6 +43,7 @@ const axios_1 = __importDefault(require("axios"));
 const dotenv = __importStar(require("dotenv"));
 const provider_factory_1 = require("./providers/provider.factory");
 const provider_interface_1 = require("./providers/provider.interface");
+const windows_spooler_provider_1 = require("./providers/windows-spooler.provider");
 // ─────────────────────────────────────────────────────────────────────────────
 // VERSION
 // ─────────────────────────────────────────────────────────────────────────────
@@ -130,6 +131,7 @@ const PORT = Number(process.env.HARDWARE_BRIDGE_PORT || 8765);
 const HOST = '127.0.0.1'; // loopback only
 const BACKEND_URL = process.env.BACKEND_API || 'http://localhost:8080/api';
 const fingerprintMode = process.env.FINGERPRINT_MODE || 'mock';
+const printerProvider = new windows_spooler_provider_1.WindowsSpoolerPrinterProvider();
 console.log([
     '',
     '========================================',
@@ -344,6 +346,50 @@ wss.on('connection', (ws, req) => {
                     isOperationInProgress = false;
                     const res = await provider.cancel();
                     ws.send(JSON.stringify({ requestId, success: true, deviceType, action, result: res }));
+                    return;
+                }
+            }
+            // ── Printer ────────────────────────────────────────────────────────────
+            if (deviceType === 'printer') {
+                if (action === 'printer.list') {
+                    const printers = await printerProvider.listPrinters();
+                    ws.send(JSON.stringify({
+                        requestId, success: true, deviceType, action,
+                        result: { printers }
+                    }));
+                    return;
+                }
+                if (action === 'printer.printReceipt') {
+                    if (!payload?.printerName) {
+                        throw new Error('printerName is required in payload');
+                    }
+                    await printerProvider.printReceipt(payload);
+                    ws.send(JSON.stringify({
+                        requestId, success: true, deviceType, action,
+                        result: { printed: true, printerName: payload.printerName }
+                    }));
+                    return;
+                }
+                if (action === 'printer.printKot') {
+                    if (!payload?.printerName) {
+                        throw new Error('printerName is required in payload');
+                    }
+                    await printerProvider.printKot(payload);
+                    ws.send(JSON.stringify({
+                        requestId, success: true, deviceType, action,
+                        result: { printed: true, printerName: payload.printerName }
+                    }));
+                    return;
+                }
+                if (action === 'printer.test') {
+                    if (!payload?.printerName) {
+                        throw new Error('printerName is required in payload');
+                    }
+                    await printerProvider.testPrint(payload.printerName);
+                    ws.send(JSON.stringify({
+                        requestId, success: true, deviceType, action,
+                        result: { printed: true, printerName: payload.printerName }
+                    }));
                     return;
                 }
             }
